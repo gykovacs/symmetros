@@ -1,0 +1,211 @@
+{
+ "nippur": {
+  "title": "Nippur",
+  "n": 233,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": false,
+  "source": "Hafford, W. B. (2013). Nippur balance pan weights. Open Context, doi:10.6078/M7FT8HZG (CC BY 4.0): the register's rows with `Has type [Label]` = weight, less those whose `Condition` text says broken with a loss or a missing part (the two repaired whole pieces kept); no period cut; register order (data/build_records.py).",
+  "file": "sources/hafford_nippur_balance_pan_weights_opencontext.csv"
+ },
+ "meso_mba": {
+  "title": "Mesopotamia MBA",
+  "n": 953,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": true,
+  "source": "Ialongo, N., Hermann, R. & Rahmstorf, L. (2021). PNAS 118(27), e2105873118, Dataset S01 (open access): Mesopotamian weights, Middle Bronze Age.",
+  "file": "sources/ialongo_hermann_rahmstorf_2021_pnas_sd01_balance_weights.csv"
+ },
+ "meso_mba_rest": {
+  "title": "Mesopotamia MBA without Ur and Nippur",
+  "n": 493,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": true,
+  "source": "Ialongo, N., Hermann, R. & Rahmstorf, L. (2021). PNAS 118(27), e2105873118, Dataset S01 (open access): Mesopotamian weights, Middle Bronze Age. The rows of Ur and Nippur removed (those are the records ur and nippur, the site publications of Hafford), so that the three records are disjoint.",
+  "file": "sources/ialongo_hermann_rahmstorf_2021_pnas_sd01_balance_weights.csv"
+ },
+ "aegean_eba": {
+  "title": "Aegean EBA",
+  "n": 112,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": true,
+  "source": "Ialongo, Hermann & Rahmstorf (2021), Dataset S01: Aegean weights, Early Bronze Age.",
+  "file": "sources/ialongo_hermann_rahmstorf_2021_pnas_sd01_balance_weights.csv"
+ },
+ "europe": {
+  "title": "Europe (Ialongo 2025)",
+  "n": 611,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": true,
+  "source": "Ialongo & Lago (2024), Nat. Hum. Behav. 8, 1660-1675, Supplementary Data 2 = Ialongo (2025) database, Zenodo doi:10.5281/zenodo.13903718 (CC BY 4.0): every balance weight with a mass in its column 'Mass (complete and reconstructed objects)' (the database has no condition column); sources/ialongo_lago_2024_european_balance_weights.md.",
+  "file": "sources/ialongo_lago_2024_european_balance_weights.csv"
+ },
+ "aegean_lba": {
+  "title": "Aegean LBA",
+  "n": 393,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": true,
+  "source": "Ialongo, Hermann & Rahmstorf (2021), Dataset S01: Aegean weights, Late Bronze Age.",
+  "file": "sources/ialongo_hermann_rahmstorf_2021_pnas_sd01_balance_weights.csv"
+ },
+ "harappa": {
+  "title": "Indus sites",
+  "n": 408,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": true,
+  "source": "Ialongo, Hermann & Rahmstorf (2021), Dataset S01: Indus weights.",
+  "file": "sources/ialongo_hermann_rahmstorf_2021_pnas_sd01_balance_weights.csv"
+ },
+ "two_hn": {
+  "title": "Indus and Nippur, mixed",
+  "n": 641,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": false,
+  "source": "The union of two records: every Indus weight (Dataset S01, Indus Valley) and every Nippur weight (the record nippur), no subsampling: a record of two systems made for the purpose, an illustration (data/build_records.py).",
+  "file": "sources/ialongo_hermann_rahmstorf_2021_pnas_sd01_balance_weights.csv; sources/hafford_nippur_balance_pan_weights_opencontext.csv"
+ },
+ "erechtheion": {
+  "title": "Erechtheion",
+  "n": 21,
+  "unit": "cm",
+  "lo": 10,
+  "hi": null,
+  "qmin": 10.0,
+  "groups": false,
+  "source": "Pakkanen, J. (2007). The Erechtheion and the length of the 'Doric-Pheidonic' foot. Talanta 38-39, 97-122. Table 1, p. 103: the 21 block dimensions of the Erechtheion whose lengths in feet are named in IG I3 474 (column 3, cm).",
+  "file": "sources/pakkanen_2013_erechtheion_IG_I3_474_blocks.csv"
+ },
+ "stone_circles_A": {
+  "title": "Stone circles (Thom)",
+  "n": 54,
+  "unit": "0.1 ft",
+  "lo": 50,
+  "hi": null,
+  "qmin": 17.0,
+  "groups": false,
+  "source": "Barnatt, J. & Moir, G. (1984). PPS 50, 197-216, appendix pp. 213-216: Thom's 1967 (MSB) diameters of the 54 class A circles (five or more undisturbed uprights, Thom's shape circular; Barnatt & Moir's Table 2, MSB), in tenths of a foot.",
+  "file": "sources/barnatt_moir_1984_stone_circle_diameters_parsed.csv"
+ },
+ "ur": {
+  "title": "Ur (Hafford 2012)",
+  "n": 328,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": false,
+  "source": "Hafford, W. B. (2012). Weighing in Mesopotamia: the balance pan weights from Ur. Akkadica 133, 21-65, appendix pp. 55-65: the 328 unbroken weights as printed (the printed mass '60' of 1929 10-17 464 read 6.00 g).",
+  "file": "sources/hafford_2012_ur_weights_parsed.csv"
+ },
+ "inset_weights": {
+  "title": "Viking inset lead weights",
+  "n": 340,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": false,
+  "source": "Hadley, D. M., Richards, J. D., Randerson, M. & Hiett, R. (2025). Illustrated Artefact Catalogue of Viking Inset Lead Weights from Britain and Ireland. ADS, doi:10.5284/1144245 (CC BY 4.0): every catalogue row with a mass in `Weight (g)` (the catalogue has no condition or identification field; its scope, Britain and Ireland, is not cut by county); catalogue order (data/build_records.py).",
+  "file": "sources/hadley_etal_2025_inset_lead_weights_catalogue_ads.csv"
+ },
+ "kaupang": {
+  "title": "Kaupang (Pedersen 2008)",
+  "n": 376,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": false,
+  "source": "Pedersen, U. (2008). Weights and balances. In Skre, D. (ed.), Means of Exchange (Kaupang Excavation Project 2), pp. 119-195, Appendix 1: the rows with `site` Kaupang (the 4 Huseby rows out) and a weight, less those marked X in his `Uncertain` column (doubtful weights, 32); every grade of `Change`; table order (375 above 0.5 g) (data/build_records.py).",
+  "file": "sources/pedersen_2008_kaupang_weights_parsed.csv"
+ },
+ "petrie_gezer": {
+  "title": "Petrie, Gezer",
+  "n": 174,
+  "unit": "grains",
+  "lo": null,
+  "hi": null,
+  "qmin": 30.0,
+  "groups": false,
+  "source": "Petrie (1926), plate XLIX: the weights from Gezer; our transcription.",
+  "file": "sources/petrie_1926_gezer_weights_parsed.csv"
+ },
+ "meso_eba_ebla": {
+  "title": "Mesopotamia EBA, Ebla",
+  "n": 73,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": true,
+  "source": "Ialongo, Hermann & Rahmstorf (2021), Dataset S01: Mesopotamian weights, Early Bronze Age, the 73 rows of the site 'Ebla EBA' as released (S01 has no condition or identification column); group = site (data/build_records.py).",
+  "file": "sources/ialongo_hermann_rahmstorf_2021_pnas_sd01_balance_weights.csv"
+ },
+ "meso_eba_diyala": {
+  "title": "Mesopotamia EBA, Diyala (Tell Asmar and Khafajeh)",
+  "n": 113,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": true,
+  "source": "Ialongo, Hermann & Rahmstorf (2021), Dataset S01: Mesopotamian weights, Early Bronze Age, the Tell Asmar and Khafajeh rows (the site column).",
+  "file": "sources/ialongo_hermann_rahmstorf_2021_pnas_sd01_balance_weights.csv"
+ },
+ "rib_roman_weights": {
+  "title": "Roman Britain, inscribed weights",
+  "n": 101,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": false,
+  "source": "Frere, S. S. & Tomlin, R. S. O. (eds) (1991). The Roman Inscriptions of Britain II, fasc. 2, RIB 2412.5-119 (inscribed weights); online edition romaninscriptionsofbritain.org (CC BY 4.0): the entries with a mass stated in the item page's `Dimensions` ('c.' estimates out), less the three whose `Condition` field states loss or breakage (2412.17, 2412.93, 2412.102) (data/build_records.py).",
+  "file": "sources/rib_roman_weights/rib_roman_weights.csv"
+ },
+ "agora_lead_weights": {
+  "title": "Athenian Agora, marked lead weights",
+  "n": 50,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": false,
+  "source": "Lang, M. & Crosby, M. (1964). The Athenian Agora X: Weights, Measures and Tokens, pp. 13-14 (marked lead weights; the tampered pieces left out).",
+  "file": "sources/agora_lead_weights/agora_lead_weights.csv"
+ },
+ "bronze_rings_ribs": {
+  "title": "Central Europe, ring and rib ingots",
+  "n": 4419,
+  "unit": "g",
+  "lo": 0.5,
+  "hi": null,
+  "qmin": 2.0,
+  "groups": false,
+  "source": "Kuijpers, M. H. G. & Popa, C. N. (2021). The origins of money: calculation of similarity indexes demonstrates the earliest development of commodity money in prehistoric Central Europe. PLoS ONE 16(1) e0240462, dataset (CC BY): rings and ribs.",
+  "file": "sources/bronze_rings_ribs/bronze_rings_ribs.csv"
+ }
+}

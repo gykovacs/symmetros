@@ -1,0 +1,8 @@
+# the environment the results were produced with (2026-11-12)
+python 3.12.2
+platform Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39
+numpy 1.26.4
+scipy 1.13.1
+numba 0.60.0
+pandas 3.0.5
+matplotlib 3.11.2

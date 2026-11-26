@@ -1,0 +1,268 @@
+page,code,site,shape,my_class,geometry,rejection,diam_1955_ft,diam_msb_ft,shape_msb,circle,in_1955,in_msb,in_msb_star
+213,D1/2,Wet Withens,C,A,R,C,96.9,,C,1,1,0,0
+213,D1/3,Nine Ladies,C,A,A,,,35.5,C,1,0,1,1
+213,D1/4,Nine Stone Close,C,R,R,E,,42.5,C,1,0,1,1
+213,D1/7,Barbrook I,CB,A,A,,,47.7,CB,0,0,1,1
+213,D1/8,Barbrook III,CB,A,A,,,86.6,CB,0,0,1,1
+213,D1/9,Hordron,CA,A,A,,,54.2,CA,0,0,1,1
+213,D2/1,Mitchell's Fold,CA,A,A,,,93.3,CA,0,0,1,1
+213,D2/2,Hoarstones,CA,A,A,,,76.0,CA,0,0,1,1
+213,L1/1,Castle Rigg,CA,A,A,,107.0,107.8,CA,0,1,1,1
+213,L1/2,Elva Plain,C,R,R,D1,113.4,113.4,C,1,1,1,0
+213,L1/3,Swinside,C,A,A,,93.7,93.7,C,1,1,1,0
+213,L1/6A,Low Longrigg NE,C,R,R,D1,66.3,71,C,1,1,1,1
+213,L1/6B,Low Longrigg SW,C,B,R,D2,51.7,49.7,C,1,1,1,1
+213,L1/6C,White Moss SW,C,R,R,D1,54.9,54.6,C,1,1,1,1
+213,L1/6D,White Moss NE,C,R,R,D1,53.3,52.0,C,1,1,1,1
+213,L1/6E,Brats Hill,CA,A,A,,,104,CA,0,0,1,1
+213,L1/7,"Long Meg, etc.",CB,A,A,,358.8,358.8,CB,0,1,1,0
+213,L1/9,Glassonby,C,R,R,A1,47.7,46.5,C,1,1,1,1
+213,L1/10,Grey Croft,CD,B,R,E,,88.9,CD,0,0,1,1
+213,L1/12,Lacra A,C,R,R,D1,,53,C,1,0,1,1
+213,L1/13,Lacra B,C,B,R,D2,,49.7,C,1,0,1,1
+213,L1/14,Studfold,C,A,R,D2,,110,C,1,0,1,1
+213,L1/16,Blakeley Raise,C,—,R,E,,,C,1,0,0,0
+213,L2/2,Cockpit,C,—,R,A2,,,C,1,0,0,0
+213,L2/10a,Gunnerkeld,C,R,R,A1,,48,C,1,0,1,1
+213,L2/10b,Gunnerkeld,C,R,R,D1,,100,C,1,0,1,1
+213,L2/11,Castlehowe Scar,C/CE,A,R,D1,,21,C,1,0,1,1
+213,L2/12a,Iron Hill,CB,R,R,A1,,49,CB,0,0,1,1
+213,L2/12b,Iron Hill,C,—,R,D1,,,C,1,0,0,0
+213,L2/13a,Oddendale,C,R,R,A1,24.0,24.0,C,1,1,1,0
+213,L2/13b,Oddendale,C,A,A,,86.0,86.0,C,1,1,1,0
+213,L2/14,Gamelands,CA,R,A,D3,145.9,146,CA,0,1,1,1
+213,L3/1,Duddo,C,B,R,E,31.5,31.5,C,1,1,1,0
+213,L3/4,Ilderton,CB,R,R,D1,,100,CB,0,0,1,1
+213,L5/1a,Druid's Temple,C,A,A,,,27.7,C,1,0,1,1
+213,L5/1b,Druid's Temple,C,—,R,D1,,,C,1,0,0,0
+213,L6/3,Stainton Dale,C,R,R,A1,,32,C,1,0,1,1
+213,L6/4,How Tallon,CE,—,R,D1,,,CE,0,0,0,0
+213,S1/1a,The Hurlers NNE,C,A,A,,,113.7,C,1,0,1,1
+213,S1/1b,The Hurlers CENTRAL,CII,A,A,,,136.7,CII,0,0,1,1
+214,S1/1c,The Hurlers SSW,C,R,R,D1,,107.6,C,1,0,1,1
+214,S1/2,Altarnun,C,R,R,E,,49.6,C,1,0,1,1
+214,S1/3,Duloe,CA,A,A,,,38.6,CA,0,0,1,1
+214,S1/4,Stripple Stones,C,B,R,D2,,147.0,C,1,0,1,1
+214,S1/5,Trippet Stones,C,A,A,,,108.3,C,1,0,1,1
+214,S1/6,Leaze,C,A,A,,,81.5,C,1,0,1,1
+214,S1/7,Fernacre,CD,A,A,,,150.7,CD,0,0,1,1
+214,S1/8,Stannon,CA,A,A,,,139.7,CA,0,0,1,1
+214,S1/10,Wendron,C,A,R,D2,,53.6,C,1,0,1,1
+214,S1/11,Boskednan,C,A,A,,,71.6,C,1,0,1,1
+214,S1/12,Porthmeor,CB,R,R,A4,,113,CB,0,0,1,1
+214,S1/13,Boscawen Un,CB,A,A,,,82.6,CB,0,0,1,1
+214,S1/14,Merry Maidens,C,A,A,,,77.8,C,1,0,1,1
+214,S1/16,Tregeseal East,CA,R,R,E,,71.6,CA,0,0,1,1
+214,S1/17,Goodaver,C,—,R,E,,,C,1,0,0,0
+214,S2/1a,Grey Wethers NE,C,A,R,E,104.5,104.5,C,1,1,1,0
+214,S2/1b,Grey Wethers SW,C,A,R,E,108.5,108.5,C,1,1,1,0
+214,S2/2,Merrivale,CB,A,A,,67.4,67.4,CB,0,1,1,0
+214,S2/3,Brisworthy,C,B,R,E,81.4,81.4,C,1,1,1,0
+214,S2/4a,Ringmoor E,C,R,R,E,41.2,41.2,C,1,1,1,0
+214,S2/4b,Ringmoor W,C,R,R,A1,11.9,11.9,C,1,1,1,0
+214,S2/5,Trowlesworthy,C,A,A,,22.3,22.3,C,1,1,1,0
+214,S2/7,Cholwichtown,C/CE,A,A,,16.0,,C,1,1,0,0
+214,S2/8,Soussons Common,CE,—,R,A1,,,CE,0,0,0,0
+214,S3/1a,Stanton Drew Centre,C,B,A,D3,370.5,372.4,C,1,1,1,1
+214,S3/1b,Stanton Drew SW,CE,—,R,D1,,,CE,0,0,0,0
+214,S3/1c,Stanton Drew NE,C/CE,B,R,D2,103.1,,C,1,1,0,0
+214,S4/1,Nine Stones,CB/CE,A,A,,29.7,,CB,0,1,0,0
+214,S4/2,Kingston Russell,CB,R,R,D1,91.1,91,CB,0,1,1,1
+214,S4/3,Hampton Down,C,R,R,D1,,35.6,C,1,0,1,1
+214,S5/1a,Stonehenge Bluestones,CP,—,R,D2,,,CP,0,0,0,0
+214,S5/1b,Stonehenge Trilithons,CE,—,R,D2,,,CE,0,0,0,0
+214,S5/1c,Stonehenge Bluestones,C,—,A,,,,C,1,0,0,0
+214,S5/1d,Stonehenge Sarsens,C,—,A,,,,C,1,0,0,0
+214,S5/2a,The Sanctuary,C,R,R,A4,,12.0,C,1,0,1,1
+214,S5/2b,The Sanctuary,C,R,R,A4,,13.6,C,1,0,1,1
+214,S5/2c,The Sanctuary,C,R,R,A4,,19.3,C,1,0,1,1
+214,S5/2d,The Sanctuary,C,R,R,A4,,30.9,C,1,0,1,1
+214,S5/2e,The Sanctuary,C,R,R,A4,,34.3,C,1,0,1,1
+214,S5/2f,The Sanctuary,C,A,A,,,46.8,C,1,0,1,1
+214,S5/2g,The Sanctuary,C,R,R,A4,,64.8,C,1,0,1,1
+214,S5/2h,The Sanctuary,C,A,A,,,129.7,C,1,0,1,1
+214,S5/3a,Avebury Outer,CP,—,A,,,,CP,0,0,0,0
+214,S5/3b,Avebury N,C,—,R,D2,,,C,1,0,0,0
+214,S5/3c,Avebury S,C,—,R,D2,,,C,1,0,0,0
+214,S5/4a,Woodhenge,CI,—,R,A4,,,CI,0,0,0,0
+214,S5/4b,Woodhenge,CI,—,R,A4,,,CI,0,0,0,0
+214,S5/4c,Woodhenge,CI,—,R,A4,,,CI,0,0,0,0
+214,S5/4d,Woodhenge,CI,—,R,A4,,,CI,0,0,0,0
+214,S5/4e,Woodhenge,CI,—,R,A4,,,CI,0,0,0,0
+214,S5/4f,Woodhenge,CI,—,R,A4,,,CI,0,0,0,0
+214,S5/5,Winterbourne Bassett,C,—,R,D1,,,C,1,0,0,0
+214,S5/6,Coate,C,—,R,D1,,,C,1,0,0,0
+214,S6/1,Rollright Stones,C,A,A,,103.6,103.6,C,1,1,1,0
+214,A1/2a,Strontoiller,C/CB,R,R,A1,14.0,16.0,C,1,1,1,1
+214,A1/2b,Strontoiller,C,A,A,,65.1,65.1,C,1,1,1,0
+214,A2/5,Kintraw,C,R,R,A1,,21.4,C,1,0,1,1
+214,A2/8a,Temple Wood,C,R,R,A1,11.2,11.2,C,1,1,1,0
+214,A2/8b,Temple Wood,C/CB,A,A,,44.2,44.2,C,1,1,1,0
+214,A2/12,Duncracraig,C,R,R,A1,21.0,21.0,C,1,1,1,0
+214,A7/22,Ardnave,CI,—,R,A4,,,CI,0,0,0,0
+214,A8/6,Machrie Moor 2,C,B,R,D2,54.9,54.9,C,1,1,1,0
+214,A9/2,Ettrick Bay,CE,—,A,,,,CE,0,0,0,0
+214,B1/1,Strichen,C,R,R,E,,44,C,1,0,1,1
+214,B1/5,Auchnagorth,C,B,R,D2,,45.0,C,1,0,1,1
+214,B1/6,Easter Aquorthies,C,A,A,,,64.0,C,1,0,1,1
+214,B1/7,Kirkton of Bourtie,C,R,R,D1,,71,C,1,0,1,1
+214,B1/8a,Sheldon of Bourtie,C,—,R,D1,,,C,1,0,0,0
+214,B1/8b,Sheldon of Bourtie,C,B,R,D2,,108.4,C,1,0,1,1
+214,B1/9,South Ythsie,CB/CE,A,A,,,28.0,CB,0,0,1,1
+214,B1/10,Shethin,C,R,R,A1,,16.9,C,1,0,1,1
+214,B1/11,Balquhain,C,B,R,D2,,67.4,C,1,0,1,1
+214,B1/13,Old Rayne,C,R,R,D1,,86,C,1,0,1,1
+214,B1/16,Chapel o' Sink,C,R,R,A2,,49.0,C,1,0,1,1
+214,B1/18,Ardlair,C,R,R,D1,,37.6,C,1,0,1,1
+214,B1/23a,Yonder Bognie,C,B,R,D2,,57.0,C,1,0,1,1
+214,B1/23b,Yonder Bognie,C,R,R,C,,80,C,1,0,1,1
+214,B1/24,Blackhill,CE,—,A,,,,CE,0,0,0,0
+214,B1/26a,Loanhead of Daviot,CE,—,R,A2,,,CE,0,0,0,0
+214,B1/26b,Loanhead of Daviot,C,R,R,A2,,54,C,1,0,1,1
+214,B1/26c,Loanhead of Daviot,C,A,A,,,67.2,C,1,0,1,1
+214,B1/27,Sands of Forvie,CE,—,R,A4,,,CE,0,0,0,0
+214,B2/1,Dyce,C,A,A,,,59.3,C,1,0,1,1
+214,B2/2,Sunhoney,C,A,A,,,83.2,C,1,0,1,1
+214,B2/3,Castle Fraser,C,B,R,D2,,66.9,C,1,0,1,1
+214,B2/4a,Esslie the Greater,C,R,R,A2,,20.6,C,1,0,1,1
+214,B2/4b,Esslie the Greater,C,R,R,A2,,59.2,C,1,0,1,1
+214,B2/4c,Esslie the Greater,CI,A,R,D2,,76.1,CI,0,0,1,1
+214,B2/5,Esslie the Lesser,C,B,R,D2,,43.6,C,1,0,1,1
+214,B2/6,Garrol Wood,CB/C,A,A,,,58.9,CB,0,0,1,1
+214,B2/7,Cullerlie,C,A,A,,,33.4,C,1,0,1,1
+214,B2/8,Melgum B,C,A,R,D2,,74.1,C,1,0,1,1
+214,B2/11,Cairnfauld,C/CA,B,R,D2,,75,C,1,0,1,1
+214,B2/14a,Leylodge,C,R,R,D1,,54,C,1,0,1,1
+214,B2/14b,Leylodge,C,R,R,C,,97,C,1,0,1,1
+214,B2/16a,Tomnagorn,C,R,R,A2,,46.8,C,1,0,1,1
+215,B2/16b,Tomnagorn,C,B,R,D2,,73.3,C,1,0,1,1
+215,B2/17,Midmar Kirk,C,A,A,,,56.9,C,1,0,1,1
+215,B2/18,Whitehill,C,R,R,D1,,72,C,1,0,1,1
+215,B3/1a,Auchquhorthies,C,R,R,A2,,49.7,C,1,0,1,1
+215,B3/1b,Auchquhorthies,C,A,A,,,75.1,C,1,0,1,1
+215,B3/3,Raedykes S,C,A,R,D2,,60,C,1,0,1,1
+215,B3/4a,Raedykes N,C,R,R,A1,,32.5,C,1,0,1,1
+215,B3/4b,Raedykes N,C,R,R,D1,,47,C,1,0,1,1
+215,B3/7,Raes of Clune,C,B,R,D2,,56.4,C,1,0,1,1
+215,B4/1a,Whitehill Wood N,C,R,R,D1,,27,C,1,0,1,1
+215,B4/1b,Whitehill Wood S,C,R,R,A1,,84,C,1,0,1,1
+215,B4/2,North Burreldales,C,R,R,F,,21.3,C,1,0,1,1
+215,B4/4,Rothiemay,C,B,R,D2,,92.0,C,1,0,1,1
+215,B5/1,Innesmill,C,A,R,D2,,110.0,C,1,0,1,1
+215,B6/1a,Little Urchany,C,R,R,A3,,35.6,C,1,0,1,1
+215,B6/1b,Little Urchany,C,B,R,D2,,68.4,C,1,0,1,1
+215,B6/2a,Moyness,C,R,R,A3,,63.0,C,1,0,1,1
+215,B6/2b,Moyness,C,R,R,D1,,98.5,C,1,0,1,1
+215,B7/1a,Balnuaran of Clava NE,CI,A,R,E,,103.6,CI,0,0,1,1
+215,B7/1b,Balnuaran of Clava C,C,A,R,E,,103.7,C,1,0,1,1
+215,B7/1c,Balnuaran of Clava SW,C,B,R,E,,104.2,C,1,0,1,1
+215,B7/2a,Culdoich,C,R,R,A2,,22.0,C,1,0,1,1
+215,B7/2b,Culdoich,C,R,R,A2,,59.1,C,1,0,1,1
+215,B7/4a,Tullochgorm,C,R,R,A2,,10.8,C,1,0,1,1
+215,B7/4b,Tullochgorm,CE,—,R,A2,,,CE,0,0,0,0
+215,B7/5,Daviot,CE,—,R,A2,,,CE,0,0,0,0
+215,B7/6,Dalcross Mains,C,R,R,A3,,39.2,C,1,0,1,1
+215,B7/10a,Delfour,C,R,R,A2,,23.6,C,1,0,1,1
+215,B7/10b,Delfour,CP,R,R,A2,,60.0,CP,0,0,1,1
+215,B7/12a,Aviemore,CA,R,R,A2,,43.0,CA,0,0,1,1
+215,B7/12b,Aviemore,C,B,R,D2,,76.0,C,1,0,1,1
+215,B7/13,Grenish,CE,—,R,A2,,,CE,0,0,0,0
+215,B7/14,Belladrum South,C,—,R,A3,,,C,1,0,0,0
+215,B7/15a,Gask,C,R,R,A2,,82.9,C,1,0,1,1
+215,B7/15b,Gask,C,B,R,D2,,119.9,C,1,0,1,1
+215,B7/16a,Tordarrock,CA,R,R,A2,,66.8,CA,0,0,1,1
+215,B7/16b,Tordarrock,C,A,A,,,113.2,C,1,0,1,1
+215,B7/17,Croftcroy,C,R,R,A3,,32.0,C,1,0,1,1
+215,B7/18a,Druidtemple,CI,R,R,A3,,38.3,CI,0,0,1,1
+215,B7/18b,Druidtemple,C,A,R,D2,,74.3,C,1,0,1,1
+215,B7/19a,Kinchyle of Dores,C,R,R,A3,,30.1,C,1,0,1,1
+215,B7/19b,Kinchyle of Dores,C,A,R,D2,,69.1,C,1,0,1,1
+215,G3/7,Torhouskie,CA,A,A,,69.3,69.3,CA,0,1,1,0
+215,G4/1,Holm of Daltallochan,CE,—,R,A4,,,CE,0,0,0,0
+215,G4/3,Drannandow,C,A,R,D2,,89.3,C,1,0,1,1
+215,G4/9,Lairdmannock,C,A,A,,20.9,20.9,C,1,1,1,0
+215,G4/12,Glenquickan N,CA,A,A,,54.5,54.5,CA,0,1,1,0
+215,G4/14,Cauldside Burn,C,A,A,,82.1,82.1,C,1,1,1,0
+215,G6/1,Twelve Apostles,CB/CI,A,A,,288.4,288.4,CB,0,1,1,0
+215,G6/2,Auldgirth,C,R,R,B,,100.0,C,1,0,1,1
+215,G7/2,Whiteholm Rigg,CA/C,B,R,D2,66.4,65.5,CA,0,1,1,1
+215,G7/3,Kirkhill,C,R,R,D1,,38,C,1,0,1,1
+215,G7/4a,Loupin Stanes E,CA,A,A,,38.7,37.7,CA,0,1,1,1
+215,G7/4b,Loupin Stanes W,C,R,R,D1,,44,C,1,0,1,1
+215,G7/5,Girdle Stanes,C,A,R,D2,130.9,131,C,1,1,1,1
+215,G7/6,Whitcastles,SP,R,A,D3,,184.8,SP,0,0,1,1
+215,G8/2,Ninestone Rigg,C,A,A,,23.2,23.2,C,1,1,1,0
+215,G8/7,Fivestanes,C,B,R,D2,,19,C,1,0,1,1
+215,G9/10,Borrowston Rigg,CII,A,A,,,136.0,CII,0,0,1,1
+215,G9/11,Ninestone Rigg,C,R,R,D1,,21,C,1,0,1,1
+215,G9/15,Burgh Hill,CI,A,A,,,43.9,CI,0,0,1,1
+215,H1/1a,Callanish,C,R,R,A3,24.0,24.0,C,1,1,1,0
+215,H1/1b,Callanish,CA,A,A,,43.3,43.3,CA,0,1,1,0
+215,H1/2,Loch Roag,C/CE,A,A,,70.0,,C,1,1,0,0
+215,H1/3a,Cnoc Fillibhir,C,—,R,D2,,,C,1,0,0,0
+215,H1/3b,Cnoc Fillibhir,C/CE?,A,A,,55.0,,C,1,1,0,0
+215,H1/4,Garynahine,CE,—,A,,,,CE,0,0,0,0
+215,H3/11,Unival,CE,—,R,A3,,,CE,0,0,0,0
+215,H3/17,Pobull Fhinn,C,A,A,,124.0,124,C,1,1,1,0
+215,H3/18,Loch a Phobuill,C,A,R,D2,139.0,139,C,1,1,1,0
+215,H4/1,Gramisdale,C,R,R,D1,,87,C,1,0,1,1
+215,H4/2,Suidheachadh Sealg,C,R,R,D1,87.4,88,C,1,1,1,1
+215,H6/5,Berneray,C,R,R,C,,32,C,1,0,1,1
+215,H7/9,Na Clachan Bhreige,C,B,R,D2,21.0,21,C,1,1,1,0
+215,M1/9a,Ardnacross,C,R,R,A1,,12,C,1,0,1,1
+215,M1/9b,Ardnacross,C,R,R,A1,,15,C,1,0,1,1
+215,M2/14a,Loch Buie,C,R,R,A1,21.8,21.8,C,1,1,1,0
+215,M2/14b,Loch Buie,C,A,A,,44.1,44.1,C,1,1,1,0
+215,M4/2,Tiree S,C,R,R,A4,,65,C,1,0,1,1
+215,N1/5,Forse Latheron,C,R,R,D1,,157.5,C,1,0,1,1
+215,N1/13,Guidebest,C,A,R,D2,,188.3,C,1,0,1,1
+215,N2/2,Abercross,C,B,R,D2,,24.0,C,1,0,1,1
+215,N2/3a,River Shin,C,B,R,D2,,13.6,C,1,0,1,1
+215,N2/3b,River Shin,C,B,R,D2,,20.5,C,1,0,1,1
+215,O1/1,Ring of Brodgar,C,—,A,,,,C,1,0,0,0
+215,P1/3,Killin,CE/CB,—,A,,,,CE,0,0,0,0
+215,P1/4,Carse Farm,C,R,R,F,,15.4,C,1,0,1,1
+215,P1/5,Balhomais,C,R,R,A1,,76,C,1,0,1,1
+215,P1/7,Lundin Farm,C,R,R,F,,19,C,1,0,1,1
+215,P1/10,Fowlis Wester,CE/C,R,R,A1,,15,CE,0,0,1,1
+215,P1/13,Monzie,C,R,R,A1,,16.4,C,1,0,1,1
+215,P1/14a,Tullybeagles E,C,R,R,D1,,23,C,1,0,1,1
+215,P1/14b,Tullybeagles W,C,R,R,D1,,31.4,C,1,0,1,1
+215,P1/16,Airlich,CE/CB,—,R,D2,,,CE,0,0,0,0
+215,P1/19a,Croft Moraig,CE,—,A,,,,CE,0,0,0,0
+215,P1/19b,Croft Moraig,C,A,R,D2,,41,C,1,0,1,1
+216,P1/19c,Croft Moraig,C,R,R,A1,,60,C,1,0,1,1
+216,P1/20,Moncrieffe House,C,—,R,C,,,C,1,0,0,0
+216,P2/1,Ardblair,C,B,R,E,,48.5,C,1,0,1,1
+216,P2/2,Tigh na Ruaich,CE,—,A,,,,CE,0,0,0,0
+216,P2/3,Druids Seat,C,A,R,D2,,28.0,C,1,0,1,1
+216,P2/4,Glenballock,C,R,R,F,,22.4,C,1,0,1,1
+216,P2/6,Colen,C,R,R,D1,,21.0,C,1,0,1,1
+216,P2/8a,Shianbank NW,C,B,R,D2,,27.5,C,1,0,1,1
+216,P2/8b,Shianbank SE,C,A,R,D2,,27.5,C,1,0,1,1
+216,P2/9,Blackfaulds,CE,—,R,A1,,,CE,0,0,0,0
+216,P2/14,Spittal of Glenshee,C,R,R,F,,12.7,C,1,0,1,1
+216,P3/2,Pitscandlie,C,R,R,D1,,55,C,1,0,1,1
+216,P7/1,Cairnpapple,CI,—,R,C,,,CI,0,0,0,0
+216,Z3/1,Stanydale,CP,—,R,A4,,,CP,0,0,0,0
+216,Z3/2,Giants Stones,CP,—,R,A4,,,CP,0,0,0,0
+216,Z3/3,Loch of Strom,CI,—,R,A4,,,CI,0,0,0,0
+216,W2/1a,Druids Circle,CE,—,A,,,,CE,0,0,0,0
+216,W2/1b,Circle 275,C,A,A,,,13.2,C,1,0,1,1
+216,W4/1,Penbedw Hall,C,A,R,D2,,116,C,1,0,1,1
+216,W5/1,Moel ty-uchaf,CP,R,R,A1,,38.2,CP,0,0,1,1
+216,W5/2,Tyfos,C,R,R,A1,,55.5,C,1,0,1,1
+216,W6/1,Kerry Pole,CP,A,A,,,86.9,CP,0,0,1,1
+216,W6/2,Rhos y Beddau,C,A,R,D2,,42.0,C,1,0,1,1
+216,W8/3,Four Stones,C,R,R,F,,17.2,C,1,0,1,1
+216,W9/2,Gors Fawr,C,A,A,,,73.2,C,1,0,1,1
+216,W9/4,Castle Garw,C,R,R,A1,,43.7,C,1,0,1,1
+216,W9/5,Rhos y Clegyrn,C,R,R,A1,,43,C,1,0,1,1
+216,W11/2a,Trecastle Mountain NE,C,A,A,,,76.3,C,1,0,1,1
+216,W11/2b,Trecastle Mountain SW,C,A,R,D2,,24.3,C,1,0,1,1
+216,W11/2c,Trecastle Mountain SW,C,R,R,C,,43.7,C,1,0,1,1
+216,W11/3,Cerrig Duon,CI/CII,A,A,,,59.8,CI,0,0,1,1
+216,W11/4a,Nant Tarw NW,C/CE,—,A,,,,C,1,0,0,0
+216,W11/4b,Nant Tarw SE,C,A,R,D2,,68.2,C,1,0,1,1
+216,W11/5,Ynys Hir,C,A,A,,,58.6,C,1,0,1,1
+216,W13/1,Grey Hill,C,R,R,A1,,32.7,C,1,0,1,1

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symmetros"
+version = "1.8.0"
+description = "Blind tests for unit systems (multiples and fractions of an unknown unit) in records of ancient measures: the test, the attribution of objects, further systems"
+readme = "README.md"
+license = {text = "MIT"}
+urls = {Homepage = "https://github.com/gykovacs/symmetros"}
+authors = [{name = "György Kovács"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "numba>=0.58", "pandas>=2.0", "matplotlib>=3.7"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["symmetros"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+symmetros = ["datasets/*.json", "datasets/*.md", "datasets/records/*.csv", "datasets/sources/*.csv", "datasets/sources/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::UserWarning:pandas"]
