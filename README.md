@@ -171,8 +171,11 @@ flowchart LR
 ## 🚀 Install and use
 
 ```bash
-pip install -e ".[test]"     # numpy, scipy, numba, pandas, matplotlib; pytest for the tests
-pytest                       # 40 tests, a few minutes
+pip install "git+https://github.com/gykovacs/symmetros@v1.8.0"     # the release: numpy, scipy, numba, pandas, matplotlib
+
+git clone https://github.com/gykovacs/symmetros && cd symmetros     # or a checkout, with the tests
+pip install -e ".[test]" && pytest                                  # 40 tests, a few minutes
+python examples/read_a_record.py ur                                 # read a bundled record
 ```
 
 ```python
