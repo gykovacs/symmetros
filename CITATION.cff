@@ -1,9 +1,20 @@
 cff-version: 1.2.0
 message: "If you use symmetros, please cite it as below."
-title: "symmetros: a blind, exact test for unit systems in records of ancient weights"
+type: software
+title: "symmetros: a blind, exact test for unit systems in records of ancient measures"
+abstract: "A blind, exact test for unit systems (multiples and fractions of one unknown unit) in records of ancient measures, with the compiled records and their sources, and the scripts, saved results, tables and figures of the papers built on it (reproduce/)."
 authors:
-  - family-names: Kovács
-    given-names: György
+  - family-names: "Kovács"
+    given-names: "György"
+    orcid: "https://orcid.org/0000-0003-1736-0988"
+    affiliation: "Analytical Minds Ltd."
 version: 1.8.0
 license: MIT
 repository-code: "https://github.com/gykovacs/symmetros"
+keywords:
+  - archaeological metrology
+  - weight systems
+  - unit systems
+  - conditional inference
+  - Monte Carlo test
+  - level-set jitter

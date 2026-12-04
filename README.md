@@ -1,7 +1,7 @@
 <h1 align="center">symmetros</h1>
 
 <p align="center">
-  <b>Is there a unit system hidden in this record of ancient weights?</b><br>
+  <b>Is there a unit system hidden in this record of ancient measures?</b><br>
   A blind, exact test that finds the unit, without being told where to look.
 </p>
 
