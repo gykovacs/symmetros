@@ -1,0 +1,20 @@
+  read_gap_permutation 10 / 18, 14 s
+read_gap_permutation done: 18 jobs, 28 s
+erechtheion        p 0.006 (1/1) unit 32.42 named 129.9 
+agora_lead_weights not read | next p 0.087 (0/1)
+stone_circles_A    not read | next p 0.106 (0/1)
+meso_eba_ebla      not read | next p 0.578 (0/1)
+rib_roman_weights  p 0.001 (1/1) unit 648.8 named 323.6 
+aegean_eba         not read | next p 0.535 (0/1)
+meso_eba_diyala    p 0.041 (1/1) unit 8.411 named 16.78 
+petrie_gezer       p 0.007 (1/1) unit 696 named 694.8 
+nippur             p 0.001 (1/1) unit 8.31 named 8.299 
+ur                 p 0.001 (1/1) unit 16.63 named 8.31 
+inset_weights      not read | next p 0.299 (0/1)
+kaupang            p 0.003 (1/1) unit 7.819 named 7.842 
+aegean_lba         p 0.004 (1/1) unit 929.9 named 92.88 
+harappa            p 0.001 (1/1) unit 13.64 named 27.27 
+meso_mba_rest      p 0.001 (1/1) unit 16.58 named 8.285 
+europe             p 0.018 (1/1) unit 3.17 named 949.8 
+two_hn             p 0.006 (1/1) unit 82.17 named 27.35 
+bronze_rings_ribs  not read | next p 0.604 (0/1)

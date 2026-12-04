@@ -1,0 +1,274 @@
+  power_families_gap_dihedral 500 / 20800, 15 s
+  power_families_gap_dihedral 1000 / 20800, 34 s
+  power_families_gap_dihedral 1500 / 20800, 48 s
+  power_families_gap_dihedral 2000 / 20800, 66 s
+  power_families_gap_dihedral 2500 / 20800, 82 s
+  power_families_gap_dihedral 3000 / 20800, 99 s
+  power_families_gap_dihedral 3500 / 20800, 116 s
+  power_families_gap_dihedral 4000 / 20800, 138 s
+  power_families_gap_dihedral 4500 / 20800, 170 s
+  power_families_gap_dihedral 5000 / 20800, 209 s
+  power_families_gap_dihedral 5500 / 20800, 239 s
+  power_families_gap_dihedral 6000 / 20800, 270 s
+  power_families_gap_dihedral 6500 / 20800, 300 s
+  power_families_gap_dihedral 7000 / 20800, 331 s
+  power_families_gap_dihedral 7500 / 20800, 366 s
+  power_families_gap_dihedral 8000 / 20800, 404 s
+  power_families_gap_dihedral 8500 / 20800, 436 s
+  power_families_gap_dihedral 9000 / 20800, 470 s
+  power_families_gap_dihedral 9500 / 20800, 532 s
+  power_families_gap_dihedral 10000 / 20800, 599 s
+  power_families_gap_dihedral 10500 / 20800, 663 s
+  power_families_gap_dihedral 11000 / 20800, 735 s
+  power_families_gap_dihedral 11500 / 20800, 795 s
+  power_families_gap_dihedral 12000 / 20800, 850 s
+  power_families_gap_dihedral 12500 / 20800, 916 s
+  power_families_gap_dihedral 13000 / 20800, 978 s
+  power_families_gap_dihedral 13500 / 20800, 1034 s
+  power_families_gap_dihedral 14000 / 20800, 1107 s
+  power_families_gap_dihedral 14500 / 20800, 1262 s
+  power_families_gap_dihedral 15000 / 20800, 1402 s
+  power_families_gap_dihedral 15500 / 20800, 1529 s
+  power_families_gap_dihedral 16000 / 20800, 1658 s
+  power_families_gap_dihedral 16500 / 20800, 1779 s
+  power_families_gap_dihedral 17000 / 20800, 1904 s
+  power_families_gap_dihedral 17500 / 20800, 2044 s
+  power_families_gap_dihedral 18000 / 20800, 2168 s
+  power_families_gap_dihedral 18500 / 20800, 2288 s
+  power_families_gap_dihedral 19000 / 20800, 2583 s
+  power_families_gap_dihedral 19500 / 20800, 2853 s
+  power_families_gap_dihedral 20000 / 20800, 3102 s
+  power_families_gap_dihedral 20500 / 20800, 3396 s
+power_families_gap_dihedral done: 20800 jobs, 3532 s
+S:flat_std:0.2:0.01@30              14 of 100
+S:flat_std:0.2:0.03@30               8 of 100
+S:flat_std:0.1:0.01@30               5 of 100
+S:flat_std:0.1:0.03@30               3 of 100
+S:flatwide:0.2:0.01@30              15 of 100
+S:flatwide:0.2:0.03@30               7 of 100
+S:flatwide:0.1:0.01@30               5 of 100
+S:flatwide:0.1:0.03@30               1 of 100
+S:L1:0.2:0.01@30                    13 of 100
+S:L1:0.2:0.03@30                    10 of 100
+S:L1:0.1:0.01@30                     6 of 100
+S:L1:0.1:0.03@30                     4 of 100
+S:a:L2:0.2:0.01@30                  12 of 100
+S:a:L2:0.2:0.03@30                   1 of 100
+S:a:L2:0.1:0.01@30                   6 of 100
+S:a:L2:0.1:0.03@30                   3 of 100
+S:a:L6:0.2:0.01@30                   8 of 100
+S:a:L6:0.2:0.03@30                  10 of 100
+S:a:L6:0.1:0.01@30                   3 of 100
+S:a:L6:0.1:0.03@30                   2 of 100
+S:a:H2r:0.2:0.01@30                 13 of 100
+S:a:H2r:0.2:0.03@30                  6 of 100
+S:a:H2r:0.1:0.01@30                  4 of 100
+S:a:H2r:0.1:0.03@30                  1 of 100
+S:a:hf:0.2:0.01@30                  15 of 100
+S:a:hf:0.2:0.03@30                   8 of 100
+S:a:hf:0.1:0.01@30                   3 of 100
+S:a:hf:0.1:0.03@30                   2 of 100
+S:a:mixed:0.2:0.01@30               11 of 100
+S:a:mixed:0.2:0.03@30                7 of 100
+S:a:mixed:0.1:0.01@30                1 of 100
+S:a:mixed:0.1:0.03@30                5 of 100
+S:a:R:0.2:0.01@30                   12 of 100
+S:a:R:0.2:0.03@30                    8 of 100
+S:a:R:0.1:0.01@30                    1 of 100
+S:a:R:0.1:0.03@30                    2 of 100
+S:a:RC:0.2:0.01@30                  15 of 100
+S:a:RC:0.2:0.03@30                   1 of 100
+S:a:RC:0.1:0.01@30                   4 of 100
+S:a:RC:0.1:0.03@30                   1 of 100
+S:flat_std:0.2:0.01@100             46 of 100
+S:flat_std:0.2:0.03@100             19 of 100
+S:flat_std:0.1:0.01@100             20 of 100
+S:flat_std:0.1:0.03@100              4 of 100
+S:flatwide:0.2:0.01@100             62 of 100
+S:flatwide:0.2:0.03@100             19 of 100
+S:flatwide:0.1:0.01@100             12 of 100
+S:flatwide:0.1:0.03@100              5 of 100
+S:L1:0.2:0.01@100                   61 of 100
+S:L1:0.2:0.03@100                   19 of 100
+S:L1:0.1:0.01@100                   23 of 100
+S:L1:0.1:0.03@100                   10 of 100
+S:a:L2:0.2:0.01@100                 39 of 100
+S:a:L2:0.2:0.03@100                 13 of 100
+S:a:L2:0.1:0.01@100                  6 of 100
+S:a:L2:0.1:0.03@100                  3 of 100
+S:a:L6:0.2:0.01@100                 31 of 100
+S:a:L6:0.2:0.03@100                 12 of 100
+S:a:L6:0.1:0.01@100                  6 of 100
+S:a:L6:0.1:0.03@100                  2 of 100
+S:a:H2r:0.2:0.01@100                30 of 100
+S:a:H2r:0.2:0.03@100                 9 of 100
+S:a:H2r:0.1:0.01@100                12 of 100
+S:a:H2r:0.1:0.03@100                 6 of 100
+S:a:hf:0.2:0.01@100                 36 of 100
+S:a:hf:0.2:0.03@100                 14 of 100
+S:a:hf:0.1:0.01@100                 11 of 100
+S:a:hf:0.1:0.03@100                  3 of 100
+S:a:mixed:0.2:0.01@100              28 of 100
+S:a:mixed:0.2:0.03@100               7 of 100
+S:a:mixed:0.1:0.01@100               8 of 100
+S:a:mixed:0.1:0.03@100               3 of 100
+S:a:R:0.2:0.01@100                  12 of 100
+S:a:R:0.2:0.03@100                   4 of 100
+S:a:R:0.1:0.01@100                   7 of 100
+S:a:R:0.1:0.03@100                   8 of 100
+S:a:RC:0.2:0.01@100                 30 of 100
+S:a:RC:0.2:0.03@100                  9 of 100
+S:a:RC:0.1:0.01@100                  5 of 100
+S:a:RC:0.1:0.03@100                  5 of 100
+S:NL:smooth:0.2:0.01@100            36 of 100
+S:NL:smooth:0.2:0.03@100            13 of 100
+S:NL:smooth:0.1:0.01@100             7 of 100
+S:NL:smooth:0.1:0.03@100             3 of 100
+S:NL:piles:0.2:0.01@100             26 of 100
+S:NL:piles:0.2:0.03@100             12 of 100
+S:NL:piles:0.1:0.01@100              4 of 100
+S:NL:piles:0.1:0.03@100              3 of 100
+S:flat_std:0.2:0.01@300             91 of 100
+S:flat_std:0.2:0.03@300             46 of 100
+S:flat_std:0.1:0.01@300             28 of 100
+S:flat_std:0.1:0.03@300             11 of 100
+S:flatwide:0.2:0.01@300             91 of 100
+S:flatwide:0.2:0.03@300             56 of 100
+S:flatwide:0.1:0.01@300             46 of 100
+S:flatwide:0.1:0.03@300             16 of 100
+S:L1:0.2:0.01@300                   96 of 100
+S:L1:0.2:0.03@300                   60 of 100
+S:L1:0.1:0.01@300                   44 of 100
+S:L1:0.1:0.03@300                   18 of 100
+S:a:L2:0.2:0.01@300                 50 of 100
+S:a:L2:0.2:0.03@300                 19 of 100
+S:a:L2:0.1:0.01@300                 19 of 100
+S:a:L2:0.1:0.03@300                  2 of 100
+S:a:L6:0.2:0.01@300                 30 of 100
+S:a:L6:0.2:0.03@300                 11 of 100
+S:a:L6:0.1:0.01@300                 11 of 100
+S:a:L6:0.1:0.03@300                  2 of 100
+S:a:H2r:0.2:0.01@300                40 of 100
+S:a:H2r:0.2:0.03@300                21 of 100
+S:a:H2r:0.1:0.01@300                16 of 100
+S:a:H2r:0.1:0.03@300                 2 of 100
+S:a:hf:0.2:0.01@300                 50 of 100
+S:a:hf:0.2:0.03@300                 21 of 100
+S:a:hf:0.1:0.01@300                 12 of 100
+S:a:hf:0.1:0.03@300                  9 of 100
+S:a:mixed:0.2:0.01@300              20 of 100
+S:a:mixed:0.2:0.03@300               9 of 100
+S:a:mixed:0.1:0.01@300               7 of 100
+S:a:mixed:0.1:0.03@300               4 of 100
+S:a:R:0.2:0.01@300                  28 of 100
+S:a:R:0.2:0.03@300                  12 of 100
+S:a:R:0.1:0.01@300                  10 of 100
+S:a:R:0.1:0.03@300                   5 of 100
+S:a:RC:0.2:0.01@300                 38 of 100
+S:a:RC:0.2:0.03@300                 14 of 100
+S:a:RC:0.1:0.01@300                 11 of 100
+S:a:RC:0.1:0.03@300                  6 of 100
+S:NL:smooth:0.2:0.01@300            63 of 100
+S:NL:smooth:0.2:0.03@300            31 of 100
+S:NL:smooth:0.1:0.01@300            23 of 100
+S:NL:smooth:0.1:0.03@300            16 of 100
+S:NL:piles:0.2:0.01@300             44 of 100
+S:NL:piles:0.2:0.03@300             19 of 100
+S:NL:piles:0.1:0.01@300             11 of 100
+S:NL:piles:0.1:0.03@300              4 of 100
+S:flat_std:0.2:0.01@900             96 of 100
+S:flat_std:0.2:0.03@900             73 of 100
+S:flat_std:0.1:0.01@900             75 of 100
+S:flat_std:0.1:0.03@900             37 of 100
+S:flatwide:0.2:0.01@900             95 of 100
+S:flatwide:0.2:0.03@900             84 of 100
+S:flatwide:0.1:0.01@900             75 of 100
+S:flatwide:0.1:0.03@900             57 of 100
+S:L1:0.2:0.01@900                   99 of 100
+S:L1:0.2:0.03@900                   95 of 100
+S:L1:0.1:0.01@900                   83 of 100
+S:L1:0.1:0.03@900                   46 of 100
+S:a:L2:0.2:0.01@900                 55 of 100
+S:a:L2:0.2:0.03@900                 21 of 100
+S:a:L2:0.1:0.01@900                 15 of 100
+S:a:L2:0.1:0.03@900                  4 of 100
+S:a:L6:0.2:0.01@900                 33 of 100
+S:a:L6:0.2:0.03@900                  6 of 100
+S:a:L6:0.1:0.01@900                  7 of 100
+S:a:L6:0.1:0.03@900                  3 of 100
+S:a:H2r:0.2:0.01@900                42 of 100
+S:a:H2r:0.2:0.03@900                19 of 100
+S:a:H2r:0.1:0.01@900                15 of 100
+S:a:H2r:0.1:0.03@900                 3 of 100
+S:a:hf:0.2:0.01@900                 55 of 100
+S:a:hf:0.2:0.03@900                 20 of 100
+S:a:hf:0.1:0.01@900                 19 of 100
+S:a:hf:0.1:0.03@900                 11 of 100
+S:a:mixed:0.2:0.01@900              32 of 100
+S:a:mixed:0.2:0.03@900               7 of 100
+S:a:mixed:0.1:0.01@900               8 of 100
+S:a:mixed:0.1:0.03@900               3 of 100
+S:a:R:0.2:0.01@900                  64 of 100
+S:a:R:0.2:0.03@900                  30 of 100
+S:a:R:0.1:0.01@900                  20 of 100
+S:a:R:0.1:0.03@900                   6 of 100
+S:a:RC:0.2:0.01@900                 53 of 100
+S:a:RC:0.2:0.03@900                 23 of 100
+S:a:RC:0.1:0.01@900                 11 of 100
+S:a:RC:0.1:0.03@900                  6 of 100
+S:NL:smooth:0.2:0.01@900            85 of 100
+S:NL:smooth:0.2:0.03@900            37 of 100
+S:NL:smooth:0.1:0.01@900            30 of 100
+S:NL:smooth:0.1:0.03@900            11 of 100
+S:NL:piles:0.2:0.01@900             47 of 100
+S:NL:piles:0.2:0.03@900             16 of 100
+S:NL:piles:0.1:0.01@900             11 of 100
+S:NL:piles:0.1:0.03@900             12 of 100
+S:flat_std:0.2:0.01@3000            50 of  50
+S:flat_std:0.2:0.03@3000            45 of  50
+S:flat_std:0.1:0.01@3000            41 of  50
+S:flat_std:0.1:0.03@3000            28 of  50
+S:flatwide:0.2:0.01@3000            48 of  50
+S:flatwide:0.2:0.03@3000            50 of  50
+S:flatwide:0.1:0.01@3000            50 of  50
+S:flatwide:0.1:0.03@3000            42 of  50
+S:L1:0.2:0.01@3000                  50 of  50
+S:L1:0.2:0.03@3000                  50 of  50
+S:L1:0.1:0.01@3000                  47 of  50
+S:L1:0.1:0.03@3000                  40 of  50
+S:a:L2:0.2:0.01@3000                26 of  50
+S:a:L2:0.2:0.03@3000                13 of  50
+S:a:L2:0.1:0.01@3000                14 of  50
+S:a:L2:0.1:0.03@3000                 2 of  50
+S:a:L6:0.2:0.01@3000                20 of  50
+S:a:L6:0.2:0.03@3000                 2 of  50
+S:a:L6:0.1:0.01@3000                 4 of  50
+S:a:L6:0.1:0.03@3000                 3 of  50
+S:a:H2r:0.2:0.01@3000               28 of  50
+S:a:H2r:0.2:0.03@3000               11 of  50
+S:a:H2r:0.1:0.01@3000                6 of  50
+S:a:H2r:0.1:0.03@3000                2 of  50
+S:a:hf:0.2:0.01@3000                27 of  50
+S:a:hf:0.2:0.03@3000                15 of  50
+S:a:hf:0.1:0.01@3000                13 of  50
+S:a:hf:0.1:0.03@3000                 5 of  50
+S:a:mixed:0.2:0.01@3000             15 of  50
+S:a:mixed:0.2:0.03@3000              7 of  50
+S:a:mixed:0.1:0.01@3000              2 of  50
+S:a:mixed:0.1:0.03@3000              1 of  50
+S:a:R:0.2:0.01@3000                 44 of  50
+S:a:R:0.2:0.03@3000                 28 of  50
+S:a:R:0.1:0.01@3000                 31 of  50
+S:a:R:0.1:0.03@3000                 20 of  50
+S:a:RC:0.2:0.01@3000                28 of  50
+S:a:RC:0.2:0.03@3000                 9 of  50
+S:a:RC:0.1:0.01@3000                 7 of  50
+S:a:RC:0.1:0.03@3000                 1 of  50
+S:NL:smooth:0.2:0.01@3000           39 of  50
+S:NL:smooth:0.2:0.03@3000           22 of  50
+S:NL:smooth:0.1:0.01@3000           14 of  50
+S:NL:smooth:0.1:0.03@3000            7 of  50
+S:NL:piles:0.2:0.01@3000            33 of  50
+S:NL:piles:0.2:0.03@3000             5 of  50
+S:NL:piles:0.1:0.01@3000             8 of  50
+S:NL:piles:0.1:0.03@3000             5 of  50

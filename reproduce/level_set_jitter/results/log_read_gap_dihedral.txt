@@ -1,0 +1,20 @@
+  read_gap_dihedral 10 / 18, 19 s
+read_gap_dihedral done: 18 jobs, 35 s
+erechtheion        p 0.009 (1/1) unit 32.42 named 129.9 
+agora_lead_weights not read | next p 0.159 (0/1)
+stone_circles_A    not read | next p 0.113 (0/1)
+meso_eba_ebla      not read | next p 0.637 (0/1)
+rib_roman_weights  p 0.001 (1/1) unit 648.8 named 323.6 
+aegean_eba         not read | next p 0.496 (0/1)
+meso_eba_diyala    not read | next p 0.080 (0/1)
+petrie_gezer       p 0.002 (1/1) unit 696 named 694.8 
+nippur             p 0.001 (1/1) unit 8.309 named 8.299 
+ur                 p 0.001 (1/1) unit 16.63 named 8.31 
+inset_weights      not read | next p 0.230 (0/1)
+kaupang            p 0.004 (1/1) unit 7.816 named 7.842 
+aegean_lba         p 0.004 (1/1) unit 926.1 named 92.88 
+harappa            p 0.002 (1/1) unit 13.64 named 27.27 
+meso_mba_rest      p 0.001 (1/1) unit 16.59 named 8.285 
+europe             p 0.011 (1/1) unit 3.17 named 949.8 
+two_hn             p 0.023 (1/1) unit 82.19 named 27.35 
+bronze_rings_ribs  not read | next p 0.927 (0/1)

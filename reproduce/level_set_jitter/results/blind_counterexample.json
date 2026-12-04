@@ -1,0 +1,20 @@
+{
+ "NL:smooth@300": {
+  "reject_at_5pc": 1.0,
+  "median_p": 0.01,
+  "records": 40,
+  "copies": 99
+ },
+ "L1@300": {
+  "reject_at_5pc": 1.0,
+  "median_p": 0.01,
+  "records": 40,
+  "copies": 99
+ },
+ "D:humps:0:0.02@300": {
+  "reject_at_5pc": 1.0,
+  "median_p": 0.01,
+  "records": 40,
+  "copies": 99
+ }
+}

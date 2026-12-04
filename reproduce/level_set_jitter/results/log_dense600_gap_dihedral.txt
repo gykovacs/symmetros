@@ -1,0 +1,33 @@
+  dense_gap_dihedral 200 / 4800, 45 s
+  dense_gap_dihedral 400 / 4800, 97 s
+  dense_gap_dihedral 600 / 4800, 151 s
+  dense_gap_dihedral 800 / 4800, 205 s
+  dense_gap_dihedral 1000 / 4800, 259 s
+  dense_gap_dihedral 1200 / 4800, 313 s
+  dense_gap_dihedral 1400 / 4800, 362 s
+  dense_gap_dihedral 1600 / 4800, 410 s
+  dense_gap_dihedral 1800 / 4800, 461 s
+  dense_gap_dihedral 2000 / 4800, 505 s
+  dense_gap_dihedral 2200 / 4800, 555 s
+  dense_gap_dihedral 2400 / 4800, 597 s
+  dense_gap_dihedral 2600 / 4800, 639 s
+  dense_gap_dihedral 2800 / 4800, 682 s
+  dense_gap_dihedral 3000 / 4800, 724 s
+  dense_gap_dihedral 3200 / 4800, 773 s
+  dense_gap_dihedral 3400 / 4800, 814 s
+  dense_gap_dihedral 3600 / 4800, 855 s
+  dense_gap_dihedral 3800 / 4800, 895 s
+  dense_gap_dihedral 4000 / 4800, 936 s
+  dense_gap_dihedral 4200 / 4800, 976 s
+  dense_gap_dihedral 4400 / 4800, 1016 s
+  dense_gap_dihedral 4600 / 4800, 1056 s
+  dense_gap_dihedral 4800 / 4800, 1099 s
+dense_gap_dihedral done: 4800 jobs, 1099 s
+NL:smooth@100               35 of 600
+NL:piles@100                39 of 600
+NL:smooth@300               63 of 600
+NL:piles@300                40 of 600
+NL:smooth@900               73 of 600
+NL:piles@900                57 of 600
+NL:smooth@3000              81 of 600
+NL:piles@3000               68 of 600

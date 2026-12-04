@@ -1,0 +1,40 @@
+{
+ "chances": {
+  "ur": 0.16825,
+  "nippur": 0.1745,
+  "meso_mba_rest": 0.17875,
+  "meso_eba_diyala": 0.17275,
+  "rib_roman_weights": 0.17275,
+  "agora_lead_weights": 0.32975,
+  "petrie_gezer": 0.5305
+ },
+ "standards": {
+  "Mesopotamian shekel": [
+   "ur",
+   "nippur",
+   "meso_mba_rest",
+   "meso_eba_diyala"
+  ],
+  "Roman pound": [
+   "rib_roman_weights"
+  ],
+  "Solonian stater": [
+   "agora_lead_weights"
+  ],
+  "Egyptian qedet or Judahite shekel (Gezer)": [
+   "petrie_gezer"
+  ]
+ },
+ "product_by_record": 2.7396990505001573e-05,
+ "product_by_standard": 0.0054017477408984365,
+ "product_by_standard_without_threshold": 0.010182370859374998,
+ "threshold_records": [
+  "petrie_gezer",
+  "meso_eba_diyala"
+ ],
+ "assumptions": [
+  "one record per standard, the one most likely to agree by chance",
+  "independence across standards",
+  "conditional on being read"
+ ]
+}

@@ -15,6 +15,7 @@ dependencies = ["numpy>=1.24", "scipy>=1.10", "numba>=0.58", "pandas>=2.0", "mat
 
 [project.optional-dependencies]
 test = ["pytest>=7"]
+reproduce = ["pytest>=7", "openpyxl>=3"]   # the scripts in reproduce/ (exact library versions: reproduce/requirements.txt)
 
 [tool.setuptools]
 packages = ["symmetros"]

@@ -7,3 +7,8 @@ dist/
 paper/
 # external datasets that cannot be redistributed (symmetros/datasets/external/README.md)
 symmetros/datasets/external/**/*.xlsx
+# reproduce/: results as they arrive (the finished .json is committed), smoke runs, check runs, third-party code not redistributed
+reproduce/**/*.partial.jsonl
+reproduce/**/*_quick.json
+reproduce/**/check199/
+reproduce/**/reference/

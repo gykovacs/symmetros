@@ -1,0 +1,33 @@
+  dense_gap_mirror 200 / 4800, 25 s
+  dense_gap_mirror 400 / 4800, 50 s
+  dense_gap_mirror 600 / 4800, 74 s
+  dense_gap_mirror 800 / 4800, 98 s
+  dense_gap_mirror 1000 / 4800, 122 s
+  dense_gap_mirror 1200 / 4800, 148 s
+  dense_gap_mirror 1400 / 4800, 177 s
+  dense_gap_mirror 1600 / 4800, 207 s
+  dense_gap_mirror 1800 / 4800, 236 s
+  dense_gap_mirror 2000 / 4800, 261 s
+  dense_gap_mirror 2200 / 4800, 288 s
+  dense_gap_mirror 2400 / 4800, 312 s
+  dense_gap_mirror 2600 / 4800, 337 s
+  dense_gap_mirror 2800 / 4800, 363 s
+  dense_gap_mirror 3000 / 4800, 388 s
+  dense_gap_mirror 3200 / 4800, 414 s
+  dense_gap_mirror 3400 / 4800, 443 s
+  dense_gap_mirror 3600 / 4800, 474 s
+  dense_gap_mirror 3800 / 4800, 504 s
+  dense_gap_mirror 4000 / 4800, 535 s
+  dense_gap_mirror 4200 / 4800, 565 s
+  dense_gap_mirror 4400 / 4800, 595 s
+  dense_gap_mirror 4600 / 4800, 624 s
+  dense_gap_mirror 4800 / 4800, 655 s
+dense_gap_mirror done: 4800 jobs, 655 s
+NL:smooth@100               31 of 600
+NL:piles@100                36 of 600
+NL:smooth@300               55 of 600
+NL:piles@300                38 of 600
+NL:smooth@900               55 of 600
+NL:piles@900                43 of 600
+NL:smooth@3000              58 of 600
+NL:piles@3000               52 of 600

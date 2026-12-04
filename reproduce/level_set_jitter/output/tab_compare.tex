@@ -1,0 +1,22 @@
+%% written by reproduce/level_set_jitter/scripts/tables.py from the saved results; do not edit
+\begin{tabular}{@{}lccccccccccc@{}}
+\toprule
+ & \multicolumn{7}{c}{without a system (level)} & \multicolumn{4}{c}{one system (power)} \\
+\cmidrule(lr){2-8}\cmidrule(lr){9-12}
+null & flat & smooth & \begin{tabular}[b]{@{}c@{}}broad\\humps\end{tabular} & \begin{tabular}[b]{@{}c@{}}tight\\piles\end{tabular} & realistic & \begin{tabular}[b]{@{}c@{}}dense,\\smooth\end{tabular} & \begin{tabular}[b]{@{}c@{}}dense,\\piles\end{tabular} & \begin{tabular}[b]{@{}c@{}}smooth\\$\tfrac15$, 3\,\%\end{tabular} & \begin{tabular}[b]{@{}c@{}}smooth\\$\tfrac1{10}$, 1\,\%\end{tabular} & \begin{tabular}[b]{@{}c@{}}humps\\$\tfrac15$, 2\,\%\end{tabular} & \begin{tabular}[b]{@{}c@{}}dense\\$\tfrac15$, 1\,\%\end{tabular} \\
+\midrule
+level-set jitter (this paper) & .050 & .055 & .060 & .065 & .065 & .065 & .070 & .570 & .395 & .595 & .630 \\
+smoothed copies & .050 & .075 & \textbf{.985} & \textbf{1} & \textbf{.980} & \textbf{.910} & \textbf{1} & .780 & .555 & .995 & 1 \\
+kernel replicas & .045 & .050 & \textbf{.965} & \textbf{.995} & \textbf{.975} & \textbf{.905} & \textbf{1} & .805 & .520 & .995 & 1 \\
+uniform on the range & .015 & .010 & \textbf{.950} & \textbf{.985} & \textbf{.965} & \textbf{.825} & \textbf{.995} & .655 & .370 & .985 & 1 \\
+values jittered by 15\,\% & .060 & .045 & \textbf{.980} & \textbf{1} & \textbf{.985} & \textbf{1} & \textbf{1} & .760 & .510 & .995 & 1 \\
+spacings permuted & .045 & .000 & \textbf{.635} & \textbf{.830} & \textbf{.470} & \textbf{.120} & \textbf{.670} & .225 & .055 & .565 & .960 \\
+blocks of 10 spacings & .045 & .000 & .065 & \textbf{.315} & \textbf{.090} & \textbf{.115} & \textbf{.390} & .295 & .120 & .150 & .870 \\
+random shift & .045 & .015 & .030 & .030 & .015 & \textbf{.175} & \textbf{.100} & .055 & .020 & .045 & .140 \\
+interval jitter, 2\,\% & \textbf{.100} & .045 & \textbf{.205} & \textbf{.385} & \textbf{.280} & \textbf{.290} & \textbf{.460} & .145 & .150 & .170 & .810 \\
+interval jitter, half octave & \textbf{.095} & .045 & \textbf{.930} & \textbf{.990} & \textbf{.970} & \textbf{.935} & \textbf{.995} & .795 & .510 & .980 & 1 \\
+pattern jitter, $R$ 0.5\,\% & .035 & .040 & \textbf{.285} & \textbf{.245} & \textbf{.225} & \textbf{.115} & \textbf{.105} & .695 & .400 & .835 & .730 \\
+pattern jitter, $R$ 2\,\% & .070 & .035 & \textbf{.105} & .070 & .055 & .065 & .045 & .590 & .370 & .555 & .535 \\
+gap tree, mirror & .040 & .040 & .070 & .075 & .050 & \textbf{.150} & .055 & .465 & .360 & .400 & .570 \\
+\bottomrule
+\end{tabular}

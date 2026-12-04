@@ -1,0 +1,20 @@
+  read_not_blind 10 / 18, 38 s
+read_not_blind done: 18 jobs, 106 s
+erechtheion        p 0.001 (1/1) unit 32.64 named 130.6 
+agora_lead_weights p 0.007 (1/1) unit 448.5 named 74.75 
+stone_circles_A    not read | next p 0.144 (0/1)
+meso_eba_ebla      not read | next p 0.425 (0/1)
+rib_roman_weights  p 0.001 (1/1) unit 321.4 named 107.1 
+aegean_eba         not read | next p 0.728 (0/1)
+meso_eba_diyala    p 0.029 (1/1) unit 8.391 named 83.91 
+petrie_gezer       p 0.011 (1/1) unit 694.9 named 694.9 
+nippur             p 0.001 (1/1) unit 8.341 named 8.341 
+ur                 p 0.001 (1/1) unit 16.62 named 8.311 
+inset_weights      not read | next p 0.254 (0/1)
+kaupang            p 0.021 (1/1) unit 7.764 named 3.882 
+aegean_lba         p 0.004 (1/1) unit 928.9 named 92.89 
+harappa            p 0.001 (1/1) unit 27.18 named 27.18 
+meso_mba_rest      p 0.005 (1/1) unit 16.57 named 8.286 
+europe             not read | next p 0.080 (0/1)
+two_hn             p 0.001 (1/1) unit 82.07 named 27.36 
+bronze_rings_ribs  not read | next p 0.311 (0/1)

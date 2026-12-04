@@ -1,0 +1,242 @@
+{
+ "L1@30": {
+  "lsj_bits_median": 65.44705595836723,
+  "lsj_bits_q10": 51.44604451212235,
+  "lower_bound_median": 0.5,
+  "pj_movable_median": 23.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "L1@100": {
+  "lsj_bits_median": 90.0390231432204,
+  "lsj_bits_q10": 75.59768098180956,
+  "lower_bound_median": 10.96240625180289,
+  "pj_movable_median": 52.5,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "L1@300": {
+  "lsj_bits_median": 107.77345506219815,
+  "lsj_bits_q10": 83.26975767980873,
+  "lower_bound_median": 27.170739051770614,
+  "pj_movable_median": 56.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "L1@1000": {
+  "lsj_bits_median": 130.11361376676388,
+  "lsj_bits_q10": 88.2258137283938,
+  "lower_bound_median": 44.96322030213119,
+  "pj_movable_median": 49.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "L1@3000": {
+  "lsj_bits_median": 114.79798913239337,
+  "lsj_bits_q10": 84.47034305549192,
+  "lower_bound_median": 56.624184349574875,
+  "pj_movable_median": 29.5,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "L1@10000": {
+  "lsj_bits_median": 122.66909709207357,
+  "lsj_bits_q10": 97.79996471671325,
+  "lower_bound_median": 67.2932953006889,
+  "pj_movable_median": 25.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "flat_std@30": {
+  "lsj_bits_median": 49.860381350363866,
+  "lsj_bits_q10": 42.909252299139965,
+  "lower_bound_median": 1.0,
+  "pj_movable_median": 21.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "flat_std@100": {
+  "lsj_bits_median": 53.9380555624299,
+  "lsj_bits_q10": 42.065612918869576,
+  "lower_bound_median": 11.754887502163468,
+  "pj_movable_median": 41.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "flat_std@300": {
+  "lsj_bits_median": 42.39715865801508,
+  "lsj_bits_q10": 31.197080314032075,
+  "lower_bound_median": 21.793295300688882,
+  "pj_movable_median": 21.5,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "flat_std@1000": {
+  "lsj_bits_median": 38.47218125612982,
+  "lsj_bits_q10": 30.114547789004405,
+  "lower_bound_median": 25.915851549607147,
+  "pj_movable_median": 0.0,
+  "pj_frozen": 0.65,
+  "records": 40
+ },
+ "flat_std@3000": {
+  "lsj_bits_median": 36.302256254687514,
+  "lsj_bits_q10": 28.98691750158654,
+  "lower_bound_median": 30.339850002884624,
+  "pj_movable_median": 0.0,
+  "pj_frozen": 0.725,
+  "records": 40
+ },
+ "flat_std@10000": {
+  "lsj_bits_median": 33.46240625180289,
+  "lsj_bits_q10": 21.584962500721154,
+  "lower_bound_median": 31.292481250360577,
+  "pj_movable_median": 0.0,
+  "pj_frozen": 0.8,
+  "records": 40
+ },
+ "NL:smooth@30": {
+  "lsj_bits_median": 35.95222933121258,
+  "lsj_bits_q10": 31.45806945599952,
+  "lower_bound_median": 2.584962500721156,
+  "pj_movable_median": 17.5,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "NL:smooth@100": {
+  "lsj_bits_median": 44.02700515727187,
+  "lsj_bits_q10": 33.86788969277279,
+  "lower_bound_median": 10.0,
+  "pj_movable_median": 23.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "NL:smooth@300": {
+  "lsj_bits_median": 47.06344337685191,
+  "lsj_bits_q10": 33.05527677179821,
+  "lower_bound_median": 17.91585154960715,
+  "pj_movable_median": 9.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "NL:smooth@1000": {
+  "lsj_bits_median": 48.97277164110581,
+  "lsj_bits_q10": 34.81329283635162,
+  "lower_bound_median": 27.038407798525412,
+  "pj_movable_median": 4.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "NL:smooth@3000": {
+  "lsj_bits_median": 46.6512191118202,
+  "lsj_bits_q10": 35.67427157356213,
+  "lower_bound_median": 32.29248125036058,
+  "pj_movable_median": 4.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "NL:smooth@10000": {
+  "lsj_bits_median": 50.593221117954755,
+  "lsj_bits_q10": 40.71656628758658,
+  "lower_bound_median": 37.584962500721154,
+  "pj_movable_median": 3.5,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "NL:piles@30": {
+  "lsj_bits_median": 35.469118356417994,
+  "lsj_bits_q10": 30.255556334005743,
+  "lower_bound_median": 2.584962500721156,
+  "pj_movable_median": 16.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "NL:piles@100": {
+  "lsj_bits_median": 45.389449297055705,
+  "lsj_bits_q10": 36.867791267221556,
+  "lower_bound_median": 12.12337029924657,
+  "pj_movable_median": 23.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "NL:piles@300": {
+  "lsj_bits_median": 51.34349162297829,
+  "lsj_bits_q10": 38.01139091545417,
+  "lower_bound_median": 20.330889048885993,
+  "pj_movable_median": 13.5,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "NL:piles@1000": {
+  "lsj_bits_median": 55.50105053010368,
+  "lsj_bits_q10": 40.836267209883616,
+  "lower_bound_median": 34.75488750216347,
+  "pj_movable_median": 6.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "NL:piles@3000": {
+  "lsj_bits_median": 54.27838553636185,
+  "lsj_bits_q10": 41.508169196555045,
+  "lower_bound_median": 41.37744375108173,
+  "pj_movable_median": 4.0,
+  "pj_frozen": 0.05,
+  "records": 40
+ },
+ "NL:piles@10000": {
+  "lsj_bits_median": 60.40199018806925,
+  "lsj_bits_q10": 46.5862330208785,
+  "lower_bound_median": 48.16992500144231,
+  "pj_movable_median": 3.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "D:humps:0:0.02@30": {
+  "lsj_bits_median": 56.08762274609069,
+  "lsj_bits_q10": 45.34360666218443,
+  "lower_bound_median": 1.584962500721156,
+  "pj_movable_median": 20.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "D:humps:0:0.02@100": {
+  "lsj_bits_median": 96.41030167036412,
+  "lsj_bits_q10": 84.89027022816644,
+  "lower_bound_median": 8.584962500721156,
+  "pj_movable_median": 45.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "D:humps:0:0.02@300": {
+  "lsj_bits_median": 118.82047814225399,
+  "lsj_bits_q10": 87.87905393951667,
+  "lower_bound_median": 25.36929684741141,
+  "pj_movable_median": 61.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "D:humps:0:0.02@1000": {
+  "lsj_bits_median": 120.64791451206352,
+  "lsj_bits_q10": 94.18614402056978,
+  "lower_bound_median": 43.09473750504809,
+  "pj_movable_median": 46.5,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "D:humps:0:0.02@3000": {
+  "lsj_bits_median": 132.22868124015133,
+  "lsj_bits_q10": 110.88485810146945,
+  "lower_bound_median": 65.4345875079327,
+  "pj_movable_median": 37.0,
+  "pj_frozen": 0.0,
+  "records": 40
+ },
+ "D:humps:0:0.02@10000": {
+  "lsj_bits_median": 142.57003763227738,
+  "lsj_bits_q10": 117.42932783924677,
+  "lower_bound_median": 88.6331453035735,
+  "pj_movable_median": 22.5,
+  "pj_frozen": 0.0,
+  "records": 40
+ }
+}

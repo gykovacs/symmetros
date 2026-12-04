@@ -1,0 +1,17 @@
+  dense_not_blind 200 / 1600, 82 s
+  dense_not_blind 400 / 1600, 161 s
+  dense_not_blind 600 / 1600, 243 s
+  dense_not_blind 800 / 1600, 326 s
+  dense_not_blind 1000 / 1600, 409 s
+  dense_not_blind 1200 / 1600, 494 s
+  dense_not_blind 1400 / 1600, 576 s
+  dense_not_blind 1600 / 1600, 663 s
+dense_not_blind done: 1600 jobs, 663 s
+NL:smooth@100               14 of 200
+NL:piles@100                 9 of 200
+NL:smooth@300               15 of 200
+NL:piles@300                 9 of 200
+NL:smooth@900               21 of 200
+NL:piles@900                23 of 200
+NL:smooth@3000              19 of 200
+NL:piles@3000               29 of 200

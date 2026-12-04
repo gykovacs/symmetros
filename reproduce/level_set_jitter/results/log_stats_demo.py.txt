@@ -1,0 +1,12 @@
+  stats_demo: 2000 saved rows carry no signature: reused
+  stats_demo: 2000 of 2000 jobs already done
+copy   a:L6@300                   declared 0.060  known 0.035  searched 0.040  cosine 0.030
+copy   L1@300                     declared 0.045  known 0.045  searched 0.030  cosine 0.055
+copy   D:humps:0:0.02@300         declared 0.075  known 0.050  searched 0.065  cosine 0.030
+copy   NL:smooth@900              declared 0.015  known 0.050  searched 0.025  cosine 0.035
+level  a:L6@300                   declared 0.055  known 0.055  searched 0.045  cosine 0.040
+level  L1@300                     declared 0.060  known 0.040  searched 0.030  cosine 0.025
+level  D:humps:0:0.02@300         declared 0.040  known 0.020  searched 0.020  cosine 0.075
+level  NL:smooth@900              declared 0.085  known 0.085  searched 0.040  cosine 0.045
+power  S:a:L6:0.2:0.01@300        declared 0.310  known 0.795  searched 0.355  cosine 0.125
+power  S:NL:smooth:0.2:0.01@900   declared 0.650  known 0.985  searched 0.770  cosine 0.200

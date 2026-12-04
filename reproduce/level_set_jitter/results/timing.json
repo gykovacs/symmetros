@@ -1,0 +1,19 @@
+{
+ "dense smooth, 300": {
+  "objects": 300,
+  "copies_s": 0.8403061520075426,
+  "statistic_s": 0.25433859099575784
+ },
+ "dense smooth, 3000": {
+  "objects": 3000,
+  "copies_s": 4.17298336699605,
+  "statistic_s": 0.7657852770062163
+ },
+ "ring and rib ingots": {
+  "objects": 4419,
+  "copies_s": 5.795431516002282,
+  "statistic_s": 1.0814858880039537
+ },
+ "machine": "x86_64",
+ "copies": 199
+}

@@ -1,0 +1,74 @@
+{
+ "record, 7-200 g | every mass | jitter test": {
+  "n": 169,
+  "q": 9.700000000000006,
+  "phi": 4.204866281306889,
+  "p": 0.1235
+ },
+ "record, 7-200 g | every mass | Kendall": {
+  "n": 169,
+  "q": 9.700000000000006,
+  "phi": 4.204866281306889,
+  "p": 0.037
+ },
+ "record, 7-200 g | told the unit | jitter test": {
+  "n": 169,
+  "q": 9.674331331931935,
+  "phi": 4.216929840000199,
+  "p": 0.1305
+ },
+ "record, 7-200 g | told the unit | Kendall": {
+  "n": 169,
+  "q": 9.674331331931935,
+  "phi": 4.216929840000199,
+  "p": 0.0365
+ },
+ "shekel-range, 7-200 g (Ialongo 2025) | every mass | jitter test": {
+  "n": 140,
+  "q": 9.600000000000007,
+  "phi": 4.698876976578713,
+  "p": 0.0435
+ },
+ "shekel-range, 7-200 g (Ialongo 2025) | every mass | Kendall": {
+  "n": 140,
+  "q": 9.600000000000007,
+  "phi": 4.698876976578713,
+  "p": 0.0095
+ },
+ "shekel-range, 7-200 g (Ialongo 2025) | told the unit | jitter test": {
+  "n": 140,
+  "q": 9.615580331940446,
+  "phi": 4.701607816343734,
+  "p": 0.0475
+ },
+ "shekel-range, 7-200 g (Ialongo 2025) | told the unit | Kendall": {
+  "n": 140,
+  "q": 9.615580331940446,
+  "phi": 4.701607816343734,
+  "p": 0.01
+ },
+ "PNAS 2021 Europe group, 7-200 g (Lago et al. 2024) | every mass | jitter test": {
+  "n": 123,
+  "q": 9.600000000000007,
+  "phi": 4.9904500835917425,
+  "p": 0.0055
+ },
+ "PNAS 2021 Europe group, 7-200 g (Lago et al. 2024) | every mass | Kendall": {
+  "n": 123,
+  "q": 9.600000000000007,
+  "phi": 4.9904500835917425,
+  "p": 0.001
+ },
+ "PNAS 2021 Europe group, 7-200 g (Lago et al. 2024) | told the unit | jitter test": {
+  "n": 123,
+  "q": 9.635163998604277,
+  "phi": 5.018268813752567,
+  "p": 0.0055
+ },
+ "PNAS 2021 Europe group, 7-200 g (Lago et al. 2024) | told the unit | Kendall": {
+  "n": 123,
+  "q": 9.635163998604277,
+  "phi": 5.018268813752567,
+  "p": 0.001
+ }
+}

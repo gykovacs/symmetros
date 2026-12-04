@@ -1,0 +1,19 @@
+%% written by reproduce/level_set_jitter/scripts/tables.py from the saved results; do not edit
+\begin{tabular}{@{}lcccccccccccc@{}}
+\toprule
+ & \multicolumn{5}{c}{level (without a system)} & \multicolumn{6}{c}{power (one system)} \\
+\cmidrule(lr){2-6}\cmidrule(lr){7-12}
+ & & \multicolumn{2}{c}{ten families} & \multicolumn{2}{c}{dense} & \multicolumn{2}{c}{all} & \multicolumn{2}{c}{dense} & sparse & \begin{tabular}[b]{@{}c@{}}sparse,\\3000\end{tabular} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}
+form & mean & over & largest & over & largest & raw & capped & raw & capped & capped & capped \\
+\midrule
+level-set jitter (declared) & .049 & 3 & .075 & 0 of 8 & .065 & .216 & .205 & .203 & .186 & .208 & .354 \\
+\quad cells of a quarter octave & .054 & 7 & .142 & 1 of 8 & .085 & .240 & .220 & .259 & .228 & .219 & .364 \\
+\quad cells of an octave & .048 & 3 & .083 & 0 of 8 & .070 & .219 & .208 & .211 & .188 & .211 & .329 \\
+\quad statistic not blind & .082 & 25 & .275 & 4 of 8 & .145 & -- & -- & -- & -- & -- & -- \\
+pattern jitter, $R$ 2\,\% & .053 & 5 & .090 & 1 of 8 & .085 & .136 & .122 & .172 & .146 & .118 & .055 \\
+gap tree, mirror & .054 & 3 & .083 & 5 of 8 & .097 & .207 & .192 & .182 & .125 & .203 & .330 \\
+gap tree, dihedral & .058 & 3 & .090 & 5 of 8 & .135 & .267 & .241 & .259 & .147 & .256 & .444 \\
+gap tree, permutation & .064 & 9 & .205 & 7 of 8 & .215 & .288 & .248 & .297 & .161 & .262 & .455 \\
+\bottomrule
+\end{tabular}

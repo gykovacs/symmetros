@@ -1,0 +1,127 @@
+  level_not_blind: 4870 of 20000 jobs already done
+  level_not_blind 200 / 15130, 32 s
+  level_not_blind 400 / 15130, 64 s
+  level_not_blind 600 / 15130, 94 s
+  level_not_blind 800 / 15130, 121 s
+  level_not_blind 1000 / 15130, 150 s
+  level_not_blind 1200 / 15130, 184 s
+  level_not_blind 1400 / 15130, 219 s
+  level_not_blind 1600 / 15130, 255 s
+  level_not_blind 1800 / 15130, 295 s
+  level_not_blind 2000 / 15130, 338 s
+  level_not_blind 2200 / 15130, 385 s
+  level_not_blind 2400 / 15130, 425 s
+  level_not_blind 2600 / 15130, 450 s
+  level_not_blind 2800 / 15130, 479 s
+  level_not_blind 3000 / 15130, 509 s
+  level_not_blind 3200 / 15130, 549 s
+  level_not_blind 3400 / 15130, 601 s
+  level_not_blind 3600 / 15130, 647 s
+  level_not_blind 3800 / 15130, 693 s
+  level_not_blind 4000 / 15130, 739 s
+  level_not_blind 4200 / 15130, 789 s
+  level_not_blind 4400 / 15130, 841 s
+  level_not_blind 4600 / 15130, 888 s
+  level_not_blind 4800 / 15130, 933 s
+  level_not_blind 5000 / 15130, 982 s
+  level_not_blind 5200 / 15130, 1033 s
+  level_not_blind 5400 / 15130, 1102 s
+  level_not_blind 5600 / 15130, 1163 s
+  level_not_blind 5800 / 15130, 1222 s
+  level_not_blind 6000 / 15130, 1283 s
+  level_not_blind 6200 / 15130, 1341 s
+  level_not_blind 6400 / 15130, 1391 s
+  level_not_blind 6600 / 15130, 1425 s
+  level_not_blind 6800 / 15130, 1464 s
+  level_not_blind 7000 / 15130, 1510 s
+  level_not_blind 7200 / 15130, 1569 s
+  level_not_blind 7400 / 15130, 1652 s
+  level_not_blind 7600 / 15130, 1741 s
+  level_not_blind 7800 / 15130, 1836 s
+  level_not_blind 8000 / 15130, 1940 s
+  level_not_blind 8200 / 15130, 2049 s
+  level_not_blind 8400 / 15130, 2152 s
+  level_not_blind 8600 / 15130, 2248 s
+  level_not_blind 8800 / 15130, 2338 s
+  level_not_blind 9000 / 15130, 2419 s
+  level_not_blind 9200 / 15130, 2523 s
+  level_not_blind 9400 / 15130, 2651 s
+  level_not_blind 9600 / 15130, 2781 s
+  level_not_blind 9800 / 15130, 2911 s
+  level_not_blind 10000 / 15130, 3041 s
+  level_not_blind 10200 / 15130, 3157 s
+  level_not_blind 10400 / 15130, 3252 s
+  level_not_blind 10600 / 15130, 3318 s
+  level_not_blind 10800 / 15130, 3398 s
+  level_not_blind 11000 / 15130, 3504 s
+  level_not_blind 11200 / 15130, 3644 s
+  level_not_blind 11400 / 15130, 3828 s
+  level_not_blind 11600 / 15130, 4022 s
+  level_not_blind 11800 / 15130, 4258 s
+  level_not_blind 12000 / 15130, 4496 s
+  level_not_blind 12200 / 15130, 4760 s
+  level_not_blind 12400 / 15130, 5001 s
+  level_not_blind 12600 / 15130, 5228 s
+  level_not_blind 12800 / 15130, 5433 s
+  level_not_blind 13000 / 15130, 5627 s
+  level_not_blind 13200 / 15130, 5843 s
+  level_not_blind 13400 / 15130, 6110 s
+  level_not_blind 13600 / 15130, 6412 s
+  level_not_blind 13800 / 15130, 6748 s
+  level_not_blind 14000 / 15130, 7040 s
+  level_not_blind 14200 / 15130, 7257 s
+  level_not_blind 14400 / 15130, 7450 s
+  level_not_blind 14600 / 15130, 7607 s
+  level_not_blind 14800 / 15130, 7790 s
+  level_not_blind 15000 / 15130, 8061 s
+level_not_blind done: 15130 jobs, 8228 s
+L1@30          records 400   read  15 (0.037)   at a single draw  15
+a:L2@30        records 400   read  17 (0.043)   at a single draw  17
+a:L6@30        records 400   read  26 (0.065)   at a single draw  26
+a:hf@30        records 400   read  10 (0.025)   at a single draw  10
+a:H2r@30       records 400   read  21 (0.052)   at a single draw  21
+a:R@30         records 400   read  58 (0.145)   at a single draw  58
+a:RC@30        records 400   read  19 (0.048)   at a single draw  19
+flatwide@30    records 400   read  23 (0.058)   at a single draw  23
+flat_std@30    records 400   read  29 (0.072)   at a single draw  29
+a:mixed@30     records 400   read  27 (0.068)   at a single draw  27
+L1@100         records 400   read  15 (0.037)   at a single draw  15
+a:L2@100       records 400   read  17 (0.043)   at a single draw  17
+a:L6@100       records 400   read  30 (0.075)   at a single draw  30
+a:hf@100       records 400   read  16 (0.040)   at a single draw  16
+a:H2r@100      records 400   read  29 (0.072)   at a single draw  29
+a:R@100        records 400   read  34 (0.085)   at a single draw  34
+a:RC@100       records 400   read  26 (0.065)   at a single draw  26
+flatwide@100   records 400   read  12 (0.030)   at a single draw  12
+flat_std@100   records 400   read  20 (0.050)   at a single draw  20
+a:mixed@100    records 400   read  41 (0.102)   at a single draw  41
+L1@300         records 400   read  19 (0.048)   at a single draw  19
+a:L2@300       records 400   read  29 (0.072)   at a single draw  29
+a:L6@300       records 400   read  51 (0.128)   at a single draw  51
+a:hf@300       records 400   read  27 (0.068)   at a single draw  27
+a:H2r@300      records 400   read  33 (0.083)   at a single draw  33
+a:R@300        records 400   read  31 (0.077)   at a single draw  31
+a:RC@300       records 400   read  34 (0.085)   at a single draw  34
+flatwide@300   records 400   read  14 (0.035)   at a single draw  14
+flat_std@300   records 400   read  18 (0.045)   at a single draw  18
+a:mixed@300    records 400   read  54 (0.135)   at a single draw  54
+L1@900         records 400   read  12 (0.030)   at a single draw  12
+a:L2@900       records 400   read  27 (0.068)   at a single draw  27
+a:L6@900       records 400   read  47 (0.117)   at a single draw  47
+a:hf@900       records 400   read  34 (0.085)   at a single draw  34
+a:H2r@900      records 400   read  36 (0.090)   at a single draw  36
+a:R@900        records 400   read  40 (0.100)   at a single draw  40
+a:RC@900       records 400   read  44 (0.110)   at a single draw  44
+flatwide@900   records 400   read  24 (0.060)   at a single draw  24
+flat_std@900   records 400   read  15 (0.037)   at a single draw  15
+a:mixed@900    records 400   read  89 (0.223)   at a single draw  89
+L1@3000        records 400   read  10 (0.025)   at a single draw  10
+a:L2@3000      records 400   read  43 (0.107)   at a single draw  43
+a:L6@3000      records 400   read  45 (0.113)   at a single draw  45
+a:hf@3000      records 400   read  58 (0.145)   at a single draw  58
+a:H2r@3000     records 400   read  53 (0.133)   at a single draw  53
+a:R@3000       records 400   read  58 (0.145)   at a single draw  58
+a:RC@3000      records 400   read  61 (0.152)   at a single draw  61
+flatwide@3000  records 400   read  15 (0.037)   at a single draw  15
+flat_std@3000  records 400   read  10 (0.025)   at a single draw  10
+a:mixed@3000   records 400   read 110 (0.275)   at a single draw 110

@@ -1,0 +1,20 @@
+  read_cells_quarter_octave 10 / 18, 38 s
+read_cells_quarter_octave done: 18 jobs, 112 s
+erechtheion        not read | next p 0.068 (0/1)
+agora_lead_weights not read | next p 0.639 (0/1)
+stone_circles_A    not read | next p 0.158 (0/1)
+meso_eba_ebla      not read | next p 0.779 (0/1)
+rib_roman_weights  p 0.004 (1/1) unit 647.2 named 323.6 
+aegean_eba         not read | next p 0.923 (0/1)
+meso_eba_diyala    not read | next p 0.605 (0/1)
+petrie_gezer       p 0.035 (1/1) unit 281.1 named 1405 
+nippur             p 0.001 (1/1) unit 8.299 named 8.299 
+ur                 p 0.002 (1/1) unit 16.62 named 8.31 
+inset_weights      not read | next p 0.563 (0/1)
+kaupang            p 0.024 (1/1) unit 7.842 named 7.842 
+aegean_lba         p 0.003 (1/1) unit 1112 named 92.66 
+harappa            p 0.005 (1/1) unit 13.63 named 27.27 
+meso_mba_rest      p 0.007 (1/1) unit 16.57 named 8.285 
+europe             not read | next p 0.203 (0/1)
+two_hn             p 0.001 (1/1) unit 1.367 named 27.34 
+bronze_rings_ribs  not read | next p 0.591 (0/1)

@@ -1,0 +1,155 @@
+[
+ {
+  "record": "meso_mba_rest",
+  "name": "Mesopotamia MBA, other sites",
+  "objects": 488,
+  "bits": 174.3864206343442,
+  "p_lsj": 0.003,
+  "p_pj": 0.001,
+  "named": 8.28523976949836
+ },
+ {
+  "record": "ur",
+  "name": "Ur",
+  "objects": 320,
+  "bits": 202.86017209972115,
+  "p_lsj": 0.0005,
+  "p_pj": 0.0005,
+  "named": 8.30978984362983
+ },
+ {
+  "record": "nippur",
+  "name": "Nippur",
+  "objects": 233,
+  "bits": 167.44011003760454,
+  "p_lsj": 0.0005,
+  "p_pj": 0.0005,
+  "named": 8.298762313464048
+ },
+ {
+  "record": "meso_eba_ebla",
+  "name": "Ebla (EBA)",
+  "objects": 73,
+  "bits": 137.5906240496642,
+  "p_lsj": 0.497,
+  "p_pj": 0.5365,
+  "named": null
+ },
+ {
+  "record": "meso_eba_diyala",
+  "name": "Diyala",
+  "objects": 113,
+  "bits": 126.85522765569482,
+  "p_lsj": 0.0475,
+  "p_pj": 0.0655,
+  "named": 16.779468296625907
+ },
+ {
+  "record": "aegean_eba",
+  "name": "Aegean EBA",
+  "objects": 112,
+  "bits": 119.43021694189441,
+  "p_lsj": 0.7675,
+  "p_pj": 0.699,
+  "named": null
+ },
+ {
+  "record": "aegean_lba",
+  "name": "Aegean LBA",
+  "objects": 393,
+  "bits": 192.22194997031326,
+  "p_lsj": 0.003,
+  "p_pj": 0.001,
+  "named": 92.88025795642966
+ },
+ {
+  "record": "europe",
+  "name": "Europe",
+  "objects": 598,
+  "bits": 227.164354998799,
+  "p_lsj": 0.0935,
+  "p_pj": 0.0125,
+  "named": null
+ },
+ {
+  "record": "harappa",
+  "name": "Indus sites",
+  "objects": 408,
+  "bits": 182.47382253714645,
+  "p_lsj": 0.0025,
+  "p_pj": 0.008,
+  "named": 27.26518071452595
+ },
+ {
+  "record": "erechtheion",
+  "name": "Erechtheion",
+  "objects": 21,
+  "bits": 44.33171398355334,
+  "p_lsj": 0.0005,
+  "p_pj": 0.001,
+  "named": 129.88613997900507
+ },
+ {
+  "record": "stone_circles_A",
+  "name": "stone circles",
+  "objects": 54,
+  "bits": 57.31764855174004,
+  "p_lsj": 0.0605,
+  "p_pj": 0.0325,
+  "named": null
+ },
+ {
+  "record": "inset_weights",
+  "name": "inset weights",
+  "objects": 340,
+  "bits": 132.48920379382466,
+  "p_lsj": 0.3425,
+  "p_pj": 0.1865,
+  "named": null
+ },
+ {
+  "record": "kaupang",
+  "name": "Kaupang",
+  "objects": 375,
+  "bits": 124.8843881977389,
+  "p_lsj": 0.009,
+  "p_pj": 0.019,
+  "named": 7.84150685796064
+ },
+ {
+  "record": "rib_roman_weights",
+  "name": "Roman Britain",
+  "objects": 101,
+  "bits": 154.72336999543688,
+  "p_lsj": 0.0005,
+  "p_pj": 0.0005,
+  "named": 323.5806113675301
+ },
+ {
+  "record": "agora_lead_weights",
+  "name": "Athenian Agora",
+  "objects": 50,
+  "bits": 75.90035750321843,
+  "p_lsj": 0.0125,
+  "p_pj": 0.0055,
+  "named": 111.55376450767012
+ },
+ {
+  "record": "bronze_rings_ribs",
+  "name": "ring and rib ingots",
+  "objects": 4419,
+  "bits": 94.38335801867295,
+  "p_lsj": 0.4725,
+  "p_pj": 0.724,
+  "named": null
+ },
+ {
+  "record": "petrie_gezer",
+  "name": "Gezer",
+  "objects": 174,
+  "bits": 123.03590969774929,
+  "p_lsj": 0.0455,
+  "p_pj": 0.159,
+  "named": 694.7820598770807
+ }
+]

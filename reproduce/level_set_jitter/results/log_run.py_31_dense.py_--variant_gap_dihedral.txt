@@ -1,0 +1,9 @@
+  dense_gap_dihedral: 1600 of 1600 jobs already done
+NL:smooth@100               12 of 200
+NL:piles@100                10 of 200
+NL:smooth@300               21 of 200
+NL:piles@300                16 of 200
+NL:smooth@900               25 of 200
+NL:piles@900                21 of 200
+NL:smooth@3000              22 of 200
+NL:piles@3000               25 of 200

@@ -39,7 +39,7 @@ a.plot()                             # the record, dissected: the objects of eac
 <td align="center" width="25%"><h3>🎯 Blind</h3>No unit, range or tolerance is supplied. Every unit is searched, and the search is paid for inside the test.</td>
 <td align="center" width="25%"><h3>⚖️ Exact</h3>The p-value is the record's rank among copies exchangeable with it. No asymptotics; checked by enumeration.</td>
 <td align="center" width="25%"><h3>🏔️ Shape-aware</h3>The copies keep every pile and hump of the record and only move them, so clusters alone never produce a reading.</td>
-<td align="center" width="25%"><h3>♻️ Reproducible</h3>Every number of the paper comes from a script with fixed seeds, in the <a href="https://github.com/gykovacs/symmetros-paper">paper repository</a>.</td>
+<td align="center" width="25%"><h3>♻️ Reproducible</h3>Every number of the paper comes from a script with fixed seeds, in <a href="reproduce/"><code>reproduce/</code></a>.</td>
 </tr>
 </table>
 
@@ -48,7 +48,7 @@ a.plot()                             # the record, dissected: the objects of eac
 ## ✨ What it reads
 
 Seventeen published records, from Mesopotamia and the Indus to Viking Scandinavia and megalithic Britain, each read **blind** at
-1999 copies (`reproduce/01_read.py` in the [paper repository](https://github.com/gykovacs/symmetros-paper)). **Eleven are read, each at its documented unit or a simple multiple or fraction of it.** The interval is the
+1999 copies ([`reproduce/ancient_measures/scripts/01_read.py`](reproduce/ancient_measures/scripts/01_read.py)). **Eleven are read, each at its documented unit or a simple multiple or fraction of it.** The interval is the
 unit's widened 95 % resampling interval (`reproduce/27_unit_intervals.py`; the widening calibrated by `reproduce/32_unit_coverage.py`).
 
 | | Record | Objects | p | Unit named | 95 % interval | Documented unit |
@@ -198,7 +198,7 @@ r = symmetros.test(x, B=999, seed=1)       # the first test alone: r.p, r.unit
 <br>
 
 Every option is a field of `symmetros.Config`; `Config()` is the declared form. `symmetros.VARIANTS` names the forms the studies
-compare, and every script of the paper repository takes `--variant "<name>"`.
+compare, and every study script in `reproduce/` takes `--variant "<name>"`.
 
 | what | declared | alternatives |
 |---|---|---|
@@ -235,9 +235,9 @@ defines the declared set, the constructed illustration, and the documented units
 
 <br>
 
-The scripts that reproduce every number, table and figure of the paper, with their saved results, are in the paper repository,
-[https://github.com/gykovacs/symmetros-paper](https://github.com/gykovacs/symmetros-paper). They run against a pinned release of this package; script names such as `reproduce/01_read.py` on this
-page, in the docs and in the docstrings refer to that repository. The package's own pieces for such studies: `symmetros.studies` runs
+The scripts that reproduce every number, table and figure of the papers built on this package, with their saved results and the
+tables and figures they write, are in [`reproduce/`](reproduce/), one folder a paper (see its README). Script names such as
+`reproduce/01_read.py` on this page, in the docs and in the docstrings refer to `reproduce/ancient_measures/scripts/`. The package's own pieces for such studies: `symmetros.studies` runs
 many tests in parallel and writes results as they arrive (`results/<study>.partial.jsonl`, then `results/<study>.json`, in the folder
 `SYMMETROS_RESULTS`, by default `./results`), resumes where it stopped, and refuses rows of another study signature;
 `symmetros.simulate` draws the simulated families as fixed functions of (family, record number).
@@ -256,6 +256,7 @@ many tests in parallel and writes results as they arrive (`results/<study>.parti
 | `examples/` | reading a record |
 | `figures/readme/` | the figures of this page (`hero.py` draws the first; the second is the paper's leads figure) |
 | `docs/` | the null, the line sources, the region line sets, the documented units |
+| `reproduce/` | one folder a paper: its scripts, saved results, and the tables and figures they write |
 | `tests/` | exactness of the null by enumeration, its invariants, the pinned null, the statistic, systems, the simulated families, the quantogram tests |
 
 </details>

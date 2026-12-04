@@ -1,0 +1,8 @@
+# the exact library versions the saved results were produced with (environment.txt); the package itself is this repository:
+#   pip install -e ".[reproduce]" && pip install -r reproduce/requirements.txt
+numpy==1.26.4
+scipy==1.13.1
+numba==0.60.0
+pandas==3.0.5
+matplotlib==3.11.2
+pytest>=7

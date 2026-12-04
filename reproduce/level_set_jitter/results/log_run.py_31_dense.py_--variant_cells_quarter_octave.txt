@@ -1,0 +1,9 @@
+  dense_cells_quarter_octave: 1600 of 1600 jobs already done
+NL:smooth@100                6 of 200
+NL:piles@100                11 of 200
+NL:smooth@300                9 of 200
+NL:piles@300                 8 of 200
+NL:smooth@900               13 of 200
+NL:piles@900                12 of 200
+NL:smooth@3000              12 of 200
+NL:piles@3000               17 of 200

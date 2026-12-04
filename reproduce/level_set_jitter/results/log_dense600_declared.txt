@@ -1,0 +1,33 @@
+  dense 200 / 4800, 82 s
+  dense 400 / 4800, 157 s
+  dense 600 / 4800, 234 s
+  dense 800 / 4800, 315 s
+  dense 1000 / 4800, 394 s
+  dense 1200 / 4800, 473 s
+  dense 1400 / 4800, 551 s
+  dense 1600 / 4800, 631 s
+  dense 1800 / 4800, 708 s
+  dense 2000 / 4800, 786 s
+  dense 2200 / 4800, 861 s
+  dense 2400 / 4800, 934 s
+  dense 2600 / 4800, 1003 s
+  dense 2800 / 4800, 1073 s
+  dense 3000 / 4800, 1143 s
+  dense 3200 / 4800, 1219 s
+  dense 3400 / 4800, 1290 s
+  dense 3600 / 4800, 1364 s
+  dense 3800 / 4800, 1437 s
+  dense 4000 / 4800, 1511 s
+  dense 4200 / 4800, 1585 s
+  dense 4400 / 4800, 1661 s
+  dense 4600 / 4800, 1732 s
+  dense 4800 / 4800, 1811 s
+dense done: 4800 jobs, 1811 s
+NL:smooth@100               29 of 600
+NL:piles@100                22 of 600
+NL:smooth@300               30 of 600
+NL:piles@300                30 of 600
+NL:smooth@900               37 of 600
+NL:piles@900                36 of 600
+NL:smooth@3000              34 of 600
+NL:piles@3000               39 of 600
